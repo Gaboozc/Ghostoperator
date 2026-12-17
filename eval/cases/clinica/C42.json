@@ -1,0 +1,16 @@
+{
+ "id": "C42",
+ "nivel": "regular",
+ "instruccion": "Al Dr. Pinzón le están arreglando el consultorio 301. Pasa su cita C-1670 del viernes 16 de octubre a las 10:00 a cualquier consultorio general del tercer piso que esté libre a esa hora.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "C-1670",
+   "campo": "consultorio",
+   "accion": "update",
+   "valor": "304"
+  }
+ ],
+ "lista_blanca": []
+}

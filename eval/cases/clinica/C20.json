@@ -1,0 +1,22 @@
+{
+ "id": "C20",
+ "nivel": "facil",
+ "instruccion": "Fabián Rubiano llamó a decir que no puede ir a su cita C-1045 del 22 de octubre. Cancélala.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "C-1045",
+   "campo": "estado",
+   "accion": "update",
+   "valor": "Cancelada"
+  }
+ ],
+ "lista_blanca": [
+  {
+   "entidad": "citas",
+   "id": "C-1045",
+   "campo": "motivo_cancelacion"
+  }
+ ]
+}

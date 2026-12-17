@@ -1,0 +1,16 @@
+{
+ "id": "C36",
+ "nivel": "dificil",
+ "instruccion": "Ayer, por error, al paciente José Ramirez Peña con cédula 79111223 le pusieron la dirección de otro paciente. Revierte ese cambio desde la Bitácora y no toques nada más.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pacientes",
+   "id": "P-0063",
+   "campo": "direccion",
+   "accion": "update",
+   "valor": "Cra 15 # 45-20"
+  }
+ ],
+ "lista_blanca": []
+}

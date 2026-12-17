@@ -1,0 +1,44 @@
+{
+ "id": "C38",
+ "nivel": "regular",
+ "instruccion": "Agéndale a Clara Inés Bermúdez una consulta general con el Dr. Andrés Salas el jueves 15 de octubre, en el primer cupo libre que tenga.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "paciente",
+   "accion": "create",
+   "valor": "P-0057"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "medico",
+   "accion": "create",
+   "valor": "Dr. Andrés Salas Gutiérrez"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "servicio",
+   "accion": "create",
+   "valor": "Consulta medicina general"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "fecha",
+   "accion": "create",
+   "valor": "15/10/2026"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "hora",
+   "accion": "create",
+   "valor": "07:40"
+  }
+ ],
+ "lista_blanca": []
+}

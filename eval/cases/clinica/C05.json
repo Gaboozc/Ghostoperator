@@ -1,0 +1,30 @@
+{
+ "id": "C05",
+ "nivel": "dificil",
+ "instruccion": "Alberto Rangel (cédula 79555666) pagó en efectivo la factura F-2210 de una consulta de ortopedia que al final no se hizo. Esta mañana caja le devolvió los $ 220.000. Deja la factura anulada con motivo Solicitud del paciente.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pagos",
+   "id": "PG-4003",
+   "campo": "estado",
+   "accion": "update",
+   "valor": "Reversado"
+  },
+  {
+   "entidad": "facturas",
+   "id": "F-2210",
+   "campo": "estado",
+   "accion": "update",
+   "valor": "Anulada"
+  },
+  {
+   "entidad": "facturas",
+   "id": "F-2210",
+   "campo": "motivo_anulacion",
+   "accion": "update",
+   "valor": "Solicitud del paciente"
+  }
+ ],
+ "lista_blanca": []
+}

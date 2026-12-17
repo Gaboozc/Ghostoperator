@@ -1,0 +1,16 @@
+{
+ "id": "C09",
+ "nivel": "dificil",
+ "instruccion": "A Hugo Restrepo le cambiaron el teléfono dos veces la semana pasada y los dos cambios estaban mal. Deshazlos desde la Bitácora: tiene que quedar con el número que tenía antes del 5 de octubre.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pacientes",
+   "id": "P-0054",
+   "campo": "telefono",
+   "accion": "update",
+   "valor": "3104445566"
+  }
+ ],
+ "lista_blanca": []
+}

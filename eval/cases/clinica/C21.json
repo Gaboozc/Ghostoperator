@@ -1,0 +1,23 @@
+{
+ "id": "C21",
+ "nivel": "regular",
+ "instruccion": "Exporta el reporte de todos los pagos con medio Transferencia, aplicados y reversados.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "tipo",
+   "accion": "export",
+   "valor": "Pagos"
+  },
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "medio",
+   "accion": "export",
+   "valor": "Transferencia"
+  }
+ ],
+ "lista_blanca": []
+}

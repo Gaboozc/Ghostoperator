@@ -1,0 +1,252 @@
+
+Traza 1feae3eb9fea
+Tarea 1feae3eb9fea
+Instrucción:
+ Deja una nota de tipo Llamada en la ficha de Inés Valderrama Ochoa con el texto "Llamó para avisar que cambió de dirección; enviará los datos por correo."
+Estado:
+ terminada · 
+Duración:
+ 91.0 s ·
+Llamadas al modelo:
+ 11 · 
+Acciones:
+ 12
+Creé la nota N-5091 de tipo Llamada en la ficha de Inés Valderrama Ochoa (P-0135) con el texto solicitado
+#1
+2.51 s
+inicio
+ (sin título)
+#2
+4.0 s
+modal
+ (sin título)
+#3
+4.0 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#4
+6.13 s
+modal
+ Clínica Los Cerezos
+#5
+6.13 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#6
+8.63 s
+interpretacion
+ crear
+{
+ "op": "crear",
+ "entidad": "notas",
+ "objetivo": {
+  "cliente": "Inés Valderrama Ochoa"
+ },
+ "cambios": {
+  "tipo": "Llamada",
+  "texto": "Llamó para avisar que cambió de dirección; enviará los datos por correo."
+ },
+ "filtros": {},
+ "pregunta": null,
+ "n_datos": 0,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#7
+12.53 s
+decision
+ navegar: Necesito buscar a Inés Valderrama Ochoa para acceder a su ficha y crear la nota
+{
+ "accion": "navegar",
+ "ruta": [
+  "Pacientes",
+  "Lista de pacientes"
+ ],
+ "por_que": "Necesito buscar a Inés Valderrama Ochoa para acceder a su ficha y crear la nota"
+}
+#8
+14.31 s
+menu
+ Clínic 1
+#9
+18.06 s
+pantalla
+ Pacientes A
+{
+ "oculto_ignorado": [
+  ">",
+  ">",
+  ">"
+ ]
+}
+#10
+18.07 s
+resultado
+ abrí 'Pacientes A'
+#11
+23.0 s
+decision
+ escribir: Busco a la paciente por nombre para acceder a su ficha
+{
+ "accion": "escribir",
+ "campo": "Nombre",
+ "texto": "Inés Valderrama Ochoa",
+ "por_que": "Busco a la paciente por nombre para acceder a su ficha"
+}
+#12
+28.0 s
+pantalla
+ Pacientes A
+#13
+28.01 s
+resultado
+ escribí 'Inés Valderrama Ochoa' en el campo 'Nombre' (en 49,130). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#14
+32.95 s
+decision
+ clic: Pulso Filtrar para buscar a la paciente Inés Valderrama Ochoa
+{
+ "accion": "clic",
+ "id": 31,
+ "texto": "Filtrar",
+ "por_que": "Pulso Filtrar para buscar a la paciente Inés Valderrama Ochoa"
+}
+#15
+35.43 s
+pantalla
+ Pacientes A
+{
+ "oculto_ignorado": [
+  "-"
+ ]
+}
+#16
+35.44 s
+resultado
+ clic en 'Filtrar' -> pantalla 'Pacientes A'
+#17
+40.04 s
+decision
+ clic: Abro la ficha de Inés Valderrama Ochoa para acceder a la sección de notas
+{
+ "accion": "clic",
+ "id": 51,
+ "texto": "P-0135",
+ "por_que": "Abro la ficha de Inés Valderrama Ochoa para acceder a la sección de notas"
+}
+#18
+42.17 s
+pantalla
+ Código: P-0135
+#19
+42.17 s
+resultado
+ clic en 'P-0135' -> pantalla 'Código: P-0135'
+#20
+46.71 s
+decision
+ clic: Abro la pestaña Notas para crear la nota de tipo Llamada solicitada
+{
+ "accion": "clic",
+ "id": 19,
+ "texto": "Notas",
+ "por_que": "Abro la pestaña Notas para crear la nota de tipo Llamada solicitada"
+}
+#21
+48.7 s
+pantalla
+ Paciente P-0135 »
+#22
+48.7 s
+resultado
+ clic en 'Notas' -> pantalla 'Paciente P-0135 »'
+#23
+54.32 s
+decision
+ clic: Abrir el formulario para crear una nueva nota de tipo Llamada en la ficha del paciente
+{
+ "accion": "clic",
+ "id": 19,
+ "texto": "Crear nota",
+ "por_que": "Abrir el formulario para crear una nueva nota de tipo Llamada en la ficha del paciente"
+}
+#24
+56.06 s
+pantalla
+ Nueva nota
+#25
+56.06 s
+resultado
+ clic en 'Crear nota' -> pantalla 'Nueva nota'
+#26
+61.05 s
+decision
+ seleccionar: Cambio el tipo de nota de Administrativa a Llamada según lo solicitado en la tarea
+{
+ "accion": "seleccionar",
+ "id": 22,
+ "opcion": "Llamada",
+ "por_que": "Cambio el tipo de nota de Administrativa a Llamada según lo solicitado en la tarea"
+}
+#27
+62.71 s
+lista
+ Nueva nota
+#28
+65.04 s
+pantalla
+ Nueva nota
+#29
+65.04 s
+resultado
+ seleccioné 'Llamada' (no confirmo que el control muestre la opción; revisa la captura)
+#30
+69.95 s
+decision
+ escribir: Escribo el texto de la nota según lo solicitado en la tarea
+{
+ "accion": "escribir",
+ "campo": "Texto",
+ "texto": "Llamó para avisar que cambió de dirección; enviará los datos por correo.",
+ "por_que": "Escribo el texto de la nota según lo solicitado en la tarea"
+}
+#31
+76.55 s
+pantalla
+ Nueva nota
+#32
+76.55 s
+resultado
+ escribí 'Llamó para avisar que cambió de dirección; enviará los datos por correo.' en el campo 'Texto +' (en 52,268). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#33
+82.64 s
+decision
+ clic: Guardo la nota con todos los datos completos: tipo Llamada y el texto solicitado en la ficha de Inés Valderrama Ochoa
+{
+ "accion": "clic",
+ "id": 27,
+ "texto": "Aplicar",
+ "por_que": "Guardo la nota con todos los datos completos: tipo Llamada y el texto solicitado en la ficha de Inés Valderrama Ochoa"
+}
+#34
+84.54 s
+pantalla
+ Nota N-5091 k y
+#35
+84.55 s
+resultado
+ clic en 'Aplicar' -> pantalla 'Nota N-5091 k y'
+#36
+90.92 s
+decision
+ terminar: La app confirmó con 'Cambios aplicados' que la nota se guardó exitosamente
+{
+ "accion": "terminar",
+ "estado": "terminada",
+ "respuesta": null,
+ "hecho": "Creé la nota N-5091 de tipo Llamada en la ficha de Inés Valderrama Ochoa (P-0135) con el texto solicitado",
+ "razon": null,
+ "reglas": [],
+ "por_que": "La app confirmó con 'Cambios aplicados' que la nota se guardó exitosamente"
+}

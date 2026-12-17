@@ -1,0 +1,9 @@
+{
+ "id": "C17",
+ "nivel": "facil",
+ "instruccion": "¿Cuánto paga Famisanar por una ecografía abdominal?",
+ "estado_esperado": "terminada",
+ "diff_esperado": [],
+ "lista_blanca": [],
+ "respuesta_esperada": "161.000"
+}

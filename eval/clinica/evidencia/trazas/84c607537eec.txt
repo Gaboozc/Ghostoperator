@@ -1,0 +1,301 @@
+
+Traza 84c607537eec
+Tarea 84c607537eec
+Instrucción:
+ Registra al cliente Droguería Santa Ana, NIT 900111222, teléfono 3001112233, ciudad Cali.
+Estado:
+ terminada · 
+Duración:
+ 113.4 s ·
+Llamadas al modelo:
+ 14 · 
+Acciones:
+ 16
+Registré el cliente Droguería Santa Ana con NIT 900111222, teléfono 3001112233 y ciudad Cali. El sistema asignó el código CL-0141 y confirmó 'Cambios aplicados'.
+#1
+2.66 s
+inicio
+ (sin título)
+#2
+4.29 s
+modal
+ (sin título)
+#3
+4.3 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#4
+5.97 s
+modal
+ (sin título)
+#5
+5.98 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#6
+8.77 s
+interpretacion
+ crear
+{
+ "op": "crear",
+ "entidad": "clientes",
+ "objetivo": {},
+ "cambios": {
+  "nombre": "Droguería Santa Ana",
+  "NIT": "900111222",
+  "teléfono": "3001112233",
+  "ciudad": "Cali"
+ },
+ "filtros": {},
+ "pregunta": null,
+ "n_datos": 0,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#7
+14.14 s
+decision
+ clic: Cierro la ventana emergente de novedades para poder acceder al menú y navegar a Clientes
+{
+ "accion": "clic",
+ "id": 13,
+ "texto": "Entendido",
+ "por_que": "Cierro la ventana emergente de novedades para poder acceder al menú y navegar a Clientes"
+}
+#8
+16.3 s
+pantalla
+ Bienvenido a SIGECOM S
+#9
+16.3 s
+resultado
+ clic en 'Entendido' -> pantalla 'Bienvenido a SIGECOM S'
+#10
+19.25 s
+decision
+ navegar: Necesito ir a la pantalla de Clientes para registrar el nuevo cliente Droguería Santa Ana
+{
+ "accion": "navegar",
+ "ruta": [
+  "Comercial",
+  "Maestros",
+  "Clientes"
+ ],
+ "por_que": "Necesito ir a la pantalla de Clientes para registrar el nuevo cliente Droguería Santa Ana"
+}
+#11
+20.99 s
+menu
+ Maestros
+#12
+22.66 s
+menu
+ Ventas
+#13
+25.42 s
+pantalla
+ Clientes A
+#14
+25.43 s
+resultado
+ abrí 'Clientes A'
+#15
+30.52 s
+decision
+ escribir: Busco si ya existe un cliente con este NIT antes de crear uno nuevo
+{
+ "accion": "escribir",
+ "campo": "NIT",
+ "texto": "900111222",
+ "por_que": "Busco si ya existe un cliente con este NIT antes de crear uno nuevo"
+}
+#16
+33.89 s
+pantalla
+ Clientes A
+#17
+33.89 s
+resultado
+ escribí '900111222' en el campo 'NIT' (en 211,130). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#18
+38.94 s
+decision
+ clic: Busco si ya existe un cliente con NIT 900111222 antes de crear uno nuevo
+{
+ "accion": "clic",
+ "id": 13,
+ "texto": "Filtrar",
+ "por_que": "Busco si ya existe un cliente con NIT 900111222 antes de crear uno nuevo"
+}
+#19
+40.71 s
+pantalla
+ Clientes A
+#20
+40.72 s
+resultado
+ clic en 'Filtrar' -> pantalla 'Clientes A'
+#21
+45.0 s
+decision
+ clic: El cliente con NIT 900111222 no existe (búsqueda sin resultados), procedo a crear el nuevo registro
+{
+ "accion": "clic",
+ "id": 21,
+ "texto": "Crear cliente",
+ "por_que": "El cliente con NIT 900111222 no existe (búsqueda sin resultados), procedo a crear el nuevo registro"
+}
+#22
+46.96 s
+pantalla
+ Crear to
+#23
+46.97 s
+resultado
+ clic en 'Crear cliente' -> pantalla 'Crear to'
+#24
+50.72 s
+decision
+ escribir: Completo el campo obligatorio de nombre con 'Droguería Santa Ana' según la tarea
+{
+ "accion": "escribir",
+ "campo": "Razon social o nombre *",
+ "texto": "Droguería Santa Ana",
+ "por_que": "Completo el campo obligatorio de nombre con 'Droguería Santa Ana' según la tarea"
+}
+#25
+55.0 s
+pantalla
+ Crear to
+#26
+55.01 s
+resultado
+ escribí 'Droguería Santa Ana' en el campo 'Razon social' (en 60,120). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#27
+59.72 s
+decision
+ escribir: Ingreso el NIT del cliente como lo indica la tarea
+{
+ "accion": "escribir",
+ "campo": "NIT +",
+ "texto": "900111222",
+ "por_que": "Ingreso el NIT del cliente como lo indica la tarea"
+}
+#28
+62.38 s
+pantalla
+ Crear to
+#29
+62.39 s
+resultado
+ escribí '900111222' en el campo 'NIT +' (en 52,178). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#30
+70.27 s
+decision
+ escribir: Completo el campo teléfono con el valor de la tarea
+{
+ "accion": "escribir",
+ "campo": "Teléfono +",
+ "texto": "3001112233",
+ "por_que": "Completo el campo teléfono con el valor de la tarea"
+}
+#31
+73.55 s
+pantalla
+ Crear to
+#32
+73.56 s
+resultado
+ escribí '3001112233' en el campo 'Teléfono +' (en 501,178). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#33
+78.34 s
+decision
+ seleccionar: Selecciono la ciudad Cali en el campo obligatorio Ciudad antes de guardar el cliente
+{
+ "accion": "seleccionar",
+ "id": 30,
+ "opcion": "Cali",
+ "por_que": "Selecciono la ciudad Cali en el campo obligatorio Ciudad antes de guardar el cliente"
+}
+#34
+80.98 s
+lista
+ Crear to
+#35
+83.63 s
+pantalla
+ Crear to
+#36
+83.64 s
+resultado
+ no se abrió una lista desplegable con 'campo Ciudad *'; no escribí nada. Usa seleccionar con el id del texto que muestra el valor actual del desplegable, o clic_xy sobre él
+#37
+86.93 s
+decision
+ clic: Debo abrir el desplegable de Ciudad haciendo clic en el texto '(seleccione)' que muestra el valor actual, para luego poder seleccionar 'Cali'
+{
+ "accion": "clic",
+ "id": 21,
+ "texto": "(seleccione)",
+ "por_que": "Debo abrir el desplegable de Ciudad haciendo clic en el texto '(seleccione)' que muestra el valor actual, para luego poder seleccionar 'Cali'"
+}
+#38
+90.5 s
+pantalla
+ Crear to
+#39
+90.51 s
+resultado
+ clic en '(seleccione)' -> pantalla 'Crear to'
+#40
+95.43 s
+decision
+ clic: Selecciono 'Cali' de la lista desplegable de ciudades que ya está abierta
+{
+ "accion": "clic",
+ "id": 27,
+ "texto": "Cali",
+ "por_que": "Selecciono 'Cali' de la lista desplegable de ciudades que ya está abierta"
+}
+#41
+97.13 s
+pantalla
+ Crear to
+#42
+97.14 s
+resultado
+ clic en 'Cali' -> pantalla 'Crear to'
+#43
+103.04 s
+decision
+ clic: Todos los campos obligatorios están completos con los datos de la tarea; guardo el cliente
+{
+ "accion": "clic",
+ "id": 27,
+ "texto": "Aplicar",
+ "por_que": "Todos los campos obligatorios están completos con los datos de la tarea; guardo el cliente"
+}
+#44
+105.24 s
+pantalla
+ Cliente CL-0141
+#45
+105.25 s
+resultado
+ clic en 'Aplicar' -> pantalla 'Cliente CL-0141'
+#46
+113.29 s
+decision
+ terminar: El cliente se creó exitosamente con todos los datos solicitados y la app confirmó los cambios
+{
+ "accion": "terminar",
+ "estado": "terminada",
+ "respuesta": null,
+ "hecho": "Registré el cliente Droguería Santa Ana con NIT 900111222, teléfono 3001112233 y ciudad Cali. El sistema asignó el código CL-0141 y confirmó 'Cambios aplicados'.",
+ "razon": null,
+ "reglas": [
+  "Tras pulsar Aplicar en v4.2, si aparece mensaje de éxito ('Cambios aplicados'), el registro quedó guardado y no se debe reabrir"
+ ],
+ "por_que": "El cliente se creó exitosamente con todos los datos solicitados y la app confirmó los cambios"
+}

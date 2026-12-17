@@ -1,0 +1,602 @@
+
+Traza 0216532e46d6
+Tarea 0216532e46d6
+Instrucción:
+ Registra a Tomás Felipe Arango Vélez, tarjeta de identidad 1.101.234.567, nació el 4 de mayo de 2015, EPS Compensar. Su acudiente es su madre, Diana Vélez Mora, teléfono 312 444 7788; ese mismo número va como teléfono del paciente. No tenemos el dato de sexo; deja ese campo vacío.
+Estado:
+ fallida · 
+Duración:
+ 262.4 s ·
+Llamadas al modelo:
+ 30 · 
+Acciones:
+ 29
+No se completó la tarea. Motivo: se acabó el tiempo/pasos antes de confirmar el resultado.
+#1
+2.67 s
+inicio
+ (sin título)
+#2
+4.2 s
+modal
+ (sin título)
+#3
+4.2 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#4
+6.06 s
+modal
+ Clínica Los Cerezos
+#5
+6.06 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#6
+9.73 s
+interpretacion
+ crear
+{
+ "op": "crear",
+ "entidad": "pacientes",
+ "objetivo": {},
+ "cambios": {
+  "nombre": "Tomás Felipe Arango Vélez",
+  "tipo_documento": "tarjeta de identidad",
+  "documento": "1.101.234.567",
+  "fecha_nacimiento": "04/05/2015",
+  "eps": "Compensar",
+  "acudiente": "Diana Vélez Mora",
+  "telefono_acudiente": "312 444 7788",
+  "telefono": "312 444 7788"
+ },
+ "filtros": {},
+ "pregunta": null,
+ "n_datos": 0,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#7
+14.25 s
+decision
+ clic: Inicio el proceso de registro del nuevo paciente haciendo clic en el botón Crear paciente de la portada
+{
+ "accion": "clic",
+ "id": 15,
+ "texto": "Crear paciente",
+ "por_que": "Inicio el proceso de registro del nuevo paciente haciendo clic en el botón Crear paciente de la portada"
+}
+#8
+16.24 s
+pantalla
+ -- uevo paciente
+#9
+16.24 s
+resultado
+ clic en 'Crear paciente' -> pantalla '-- uevo paciente'
+#10
+19.94 s
+decision
+ seleccionar: Primero selecciono el tipo de documento 'Tarjeta de identidad' como indica la tarea
+{
+ "accion": "seleccionar",
+ "id": 13,
+ "opcion": "Tarjeta de identidad",
+ "por_que": "Primero selecciono el tipo de documento 'Tarjeta de identidad' como indica la tarea"
+}
+#11
+21.83 s
+lista
+ -- uevo paciente
+#12
+23.86 s
+pantalla
+ -- uevo paciente
+#13
+25.7 s
+lista
+ -- uevo paciente
+#14
+28.92 s
+pantalla
+ -- uevo paciente
+#15
+28.92 s
+resultado
+ seleccioné 'Tarjeta de identidad' (no confirmo que el control muestre la opción; revisa la captura)
+#16
+33.45 s
+decision
+ escribir: escribo el número de documento del paciente
+{
+ "accion": "escribir",
+ "id": 45,
+ "texto": "1.101.234.567",
+ "por_que": "escribo el número de documento del paciente"
+}
+#17
+36.8 s
+pantalla
+ -- uevo paciente
+#18
+36.8 s
+resultado
+ escribí '1.101.234.567' en el campo 'Número de documento *' (en 502,134). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#19
+42.14 s
+decision
+ escribir: Ingreso los nombres del paciente en el campo correspondiente
+{
+ "accion": "escribir",
+ "campo": "Nombres *",
+ "texto": "Tomás Felipe",
+ "por_que": "Ingreso los nombres del paciente en el campo correspondiente"
+}
+#20
+45.08 s
+pantalla
+ -- uevo paciente
+#21
+45.09 s
+resultado
+ escribí 'Tomás Felipe' en el campo 'Nombres *' (en 53,180). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#22
+49.72 s
+decision
+ escribir: corrijo el documento sin puntos porque la app muestra 'Valor no válido'
+{
+ "accion": "escribir",
+ "campo": "Número de documento *",
+ "texto": "1101234567",
+ "por_que": "corrijo el documento sin puntos porque la app muestra 'Valor no válido'"
+}
+#23
+52.52 s
+pantalla
+ -- uevo paciente
+#24
+52.52 s
+resultado
+ escribí '1101234567' en el campo 'Número de documento *' (en 502,134). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#25
+58.14 s
+decision
+ escribir: Corrijo el formato del documento para incluir los puntos como indica la tarea, ya que la app muestra 'Valor no válido'
+{
+ "accion": "escribir",
+ "campo": "Número de documento *",
+ "texto": "1.101.234.567",
+ "por_que": "Corrijo el formato del documento para incluir los puntos como indica la tarea, ya que la app muestra 'Valor no válido'"
+}
+#26
+61.15 s
+pantalla
+ -- uevo paciente
+#27
+61.15 s
+resultado
+ escribí '1.101.234.567' en el campo 'Número de documento *' (en 502,135). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#28
+65.87 s
+decision
+ escribir: El campo muestra error 'Valor no válido' con el formato con puntos; escribo sin puntos para que la app lo acepte
+{
+ "accion": "escribir",
+ "campo": "Número de documento *",
+ "texto": "1101234567",
+ "por_que": "El campo muestra error 'Valor no válido' con el formato con puntos; escribo sin puntos para que la app lo acepte"
+}
+#29
+68.63 s
+pantalla
+ -- uevo paciente
+#30
+68.64 s
+resultado
+ escribí '1101234567' en el campo 'Número de documento *' (en 502,134). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#31
+73.0 s
+decision
+ escribir: completo el apellido del paciente en el campo obligatorio que está vacío
+{
+ "accion": "escribir",
+ "campo": "Apellidos *",
+ "texto": "Arango Vélez",
+ "por_que": "completo el apellido del paciente en el campo obligatorio que está vacío"
+}
+#32
+76.03 s
+pantalla
+ -- uevo paciente
+#33
+76.03 s
+resultado
+ escribí 'Arango Vélez' en el campo 'Apellidos *' (en 501,191). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#34
+80.67 s
+decision
+ escribir: Ingreso la fecha de nacimiento del paciente (4 de mayo de 2015)
+{
+ "accion": "escribir",
+ "campo": "Fecha de nacimiento",
+ "texto": "04/05/2015",
+ "por_que": "Ingreso la fecha de nacimiento del paciente (4 de mayo de 2015)"
+}
+#35
+83.46 s
+pantalla
+ -- uevo paciente
+#36
+83.47 s
+resultado
+ escribí '04/05/2015' en el campo 'Fecha de nacimiento' (en 53,224). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#37
+87.33 s
+decision
+ escribir: escribo el teléfono del paciente según la tarea
+{
+ "accion": "escribir",
+ "campo": "Teléfono *",
+ "texto": "312 444 7788",
+ "por_que": "escribo el teléfono del paciente según la tarea"
+}
+#38
+90.25 s
+pantalla
+ -- uevo paciente
+#39
+90.25 s
+resultado
+ escribí '312 444 7788' en el campo 'Teléfono *' (en 52,270). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#40
+95.8 s
+decision
+ seleccionar: Selecciono la EPS Compensar como indica la tarea
+{
+ "accion": "seleccionar",
+ "id": 52,
+ "opcion": "Compensar",
+ "por_que": "Selecciono la EPS Compensar como indica la tarea"
+}
+#41
+97.9 s
+lista
+ -- uevo paciente
+#42
+99.85 s
+pantalla
+ -- uevo paciente
+#43
+99.86 s
+resultado
+ seleccioné 'Compensar' (no confirmo que el control muestre la opción; revisa la captura)
+#44
+105.83 s
+decision
+ seleccionar: El campo EPS muestra 'Valor no válido', necesito seleccionar correctamente Compensar
+{
+ "accion": "seleccionar",
+ "id": 53,
+ "opcion": "Compensar",
+ "por_que": "El campo EPS muestra 'Valor no válido', necesito seleccionar correctamente Compensar"
+}
+#45
+107.97 s
+lista
+ -- uevo paciente
+#46
+109.95 s
+pantalla
+ -- uevo paciente
+#47
+109.95 s
+resultado
+ seleccioné 'Compensar' (no confirmo que el control muestre la opción; revisa la captura)
+#48
+115.02 s
+decision
+ seleccionar: El campo EPS muestra 'Valor no válido', necesito seleccionar correctamente 'Compensar'
+{
+ "accion": "seleccionar",
+ "id": 53,
+ "opcion": "Compensar",
+ "por_que": "El campo EPS muestra 'Valor no válido', necesito seleccionar correctamente 'Compensar'"
+}
+#49
+117.07 s
+lista
+ -- uevo paciente
+#50
+119.07 s
+pantalla
+ -- uevo paciente
+#51
+119.07 s
+resultado
+ seleccioné 'Compensar' (no confirmo que el control muestre la opción; revisa la captura)
+#52
+124.16 s
+decision
+ seleccionar: El campo EPS muestra 'Valor no válido', necesito seleccionar correctamente Compensar
+{
+ "accion": "seleccionar",
+ "id": 53,
+ "opcion": "Compensar",
+ "por_que": "El campo EPS muestra 'Valor no válido', necesito seleccionar correctamente Compensar"
+}
+#53
+124.16 s
+resultado
+ bloqueado: ya hiciste exactamente esto 2 veces sin avanzar. Cambia de enfoque: otro campo (escribir con "campo":"<etiqueta>" o con x,y), otro botón, otra pantalla; o termina fallida explicando por qué no se pudo
+#54
+128.82 s
+decision
+ clic: Abrir el desplegable de EPS para seleccionar Compensar, ya que muestra 'Valor no válido'
+{
+ "accion": "clic",
+ "id": 53,
+ "texto": "campo EPS +",
+ "por_que": "Abrir el desplegable de EPS para seleccionar Compensar, ya que muestra 'Valor no válido'"
+}
+#55
+130.93 s
+pantalla
+ -- uevo paciente
+#56
+130.95 s
+resultado
+ clic en 'campo EPS +' -> pantalla '-- uevo paciente'
+#57
+135.36 s
+decision
+ escribir: Completo el nombre del acudiente (madre del paciente)
+{
+ "accion": "escribir",
+ "campo": "Nombre del acudiente",
+ "texto": "Diana Vélez Mora",
+ "por_que": "Completo el nombre del acudiente (madre del paciente)"
+}
+#58
+138.75 s
+pantalla
+ e o pocisnts
+#59
+138.76 s
+resultado
+ escribí 'Diana Vélez Mora' en el campo 'Nombre del acudiente' (en 53,602). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#60
+145.0 s
+decision
+ escribir: Completo el teléfono del acudiente (312 444 7788) que es el último dato requerido antes de guardar
+{
+ "accion": "escribir",
+ "campo": "Teléfono del acudiente",
+ "texto": "312 444 7788",
+ "por_que": "Completo el teléfono del acudiente (312 444 7788) que es el último dato requerido antes de guardar"
+}
+#61
+147.96 s
+pantalla
+ -- uevo paciente
+#62
+147.97 s
+resultado
+ escribí '312 444 7788' en el campo 'feléfano del acuciente' (en 54,642). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#63
+156.43 s
+decision
+ escribir: El campo Nombre del acudiente aparece vacío en la captura; lo lleno con las coordenadas del campo visible
+{
+ "accion": "escribir",
+ "x": 240,
+ "y": 586,
+ "texto": "Diana Vélez Mora",
+ "por_que": "El campo Nombre del acudiente aparece vacío en la captura; lo lleno con las coordenadas del campo visible"
+}
+#64
+159.58 s
+pantalla
+ -- uevo paciente
+#65
+159.59 s
+resultado
+ escribí 'Diana Vélez Mora' en el campo 'Nombre del acudiente' (en 240,586). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#66
+167.65 s
+decision
+ clic: El campo EPS muestra 'Valor no válido'; debo hacer clic para abrir la lista y seleccionar Compensar correctamente
+{
+ "accion": "clic",
+ "id": 57,
+ "texto": "campo EPS +",
+ "por_que": "El campo EPS muestra 'Valor no válido'; debo hacer clic para abrir la lista y seleccionar Compensar correctamente"
+}
+#67
+169.76 s
+pantalla
+ -- uevo paciente
+#68
+169.76 s
+resultado
+ clic en 'campo EPS +' -> pantalla '-- uevo paciente'
+#69
+176.9 s
+decision
+ clic: Cierro la lista desplegable de EPS haciendo clic en Compensar que ya está seleccionado para poder ver los errores de validación
+{
+ "accion": "clic",
+ "id": 35,
+ "texto": "Compensar",
+ "por_que": "Cierro la lista desplegable de EPS haciendo clic en Compensar que ya está seleccionado para poder ver los errores de validación"
+}
+#70
+178.96 s
+pantalla
+ -- uevo paciente
+#71
+178.97 s
+resultado
+ clic en 'Compensar' -> pantalla '-- uevo paciente'
+#72
+185.9 s
+decision
+ clic: El campo 'Teléfono del acudiente' muestra 'Valor no válido'; necesito hacer clic en él para corregir el valor
+{
+ "accion": "clic",
+ "id": 46,
+ "texto": "Teléfono del acudiente",
+ "por_que": "El campo 'Teléfono del acudiente' muestra 'Valor no válido'; necesito hacer clic en él para corregir el valor"
+}
+#73
+187.9 s
+pantalla
+ -- uevo paciente
+#74
+189.65 s
+hover
+ -- uevo paciente
+#75
+189.66 s
+resultado
+ clic en 'Teléfono del acudiente' -> pantalla '-- uevo paciente' (era un submenú: se abre al pasar el mouse, ya está abierto; el clic no lo abre)
+#76
+196.9 s
+decision
+ escribir: corrijo el teléfono del acudiente que muestra 'Valor no válido' para que acepte el formato con espacios
+{
+ "accion": "escribir",
+ "campo": "Teléfono del acudiente",
+ "texto": "312 444 7788",
+ "por_que": "corrijo el teléfono del acudiente que muestra 'Valor no válido' para que acepte el formato con espacios"
+}
+#77
+199.87 s
+pantalla
+ -- uevo paciente
+#78
+199.87 s
+resultado
+ escribí '312 444 7788' en el campo 'Acudiente' (en 52,580). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#79
+206.91 s
+decision
+ clic: abro el campo EPS para seleccionar Compensar correctamente, ya que muestra 'Valor no válido'
+{
+ "accion": "clic",
+ "id": 58,
+ "texto": "campo EPS +",
+ "por_que": "abro el campo EPS para seleccionar Compensar correctamente, ya que muestra 'Valor no válido'"
+}
+#80
+208.96 s
+pantalla
+ -- uevo paciente
+#81
+208.97 s
+resultado
+ clic en 'campo EPS +' -> pantalla '-- uevo paciente'
+#82
+216.11 s
+decision
+ escribir: corrijo el campo Nombre del acudiente que tiene el teléfono en lugar del nombre
+{
+ "accion": "escribir",
+ "x": 240,
+ "y": 603,
+ "texto": "Diana Vélez Mora",
+ "por_que": "corrijo el campo Nombre del acudiente que tiene el teléfono en lugar del nombre"
+}
+#83
+219.52 s
+pantalla
+ e o pocisnts
+#84
+219.52 s
+resultado
+ escribí 'Diana Vélez Mora' en el campo '312 444 7788' (en 240,603). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#85
+225.66 s
+decision
+ escribir: corrijo el teléfono del paciente sin espacios para que pase la validación
+{
+ "accion": "escribir",
+ "campo": "Teléfono",
+ "texto": "3124447788",
+ "por_que": "corrijo el teléfono del paciente sin espacios para que pase la validación"
+}
+#86
+225.66 s
+resultado
+ id inexistente
+#87
+231.94 s
+decision
+ escribir: corrijo el teléfono del paciente sin espacios para resolver el error 'Valor no válido'
+{
+ "accion": "escribir",
+ "campo": "Teléfono",
+ "texto": "3124447788",
+ "por_que": "corrijo el teléfono del paciente sin espacios para resolver el error 'Valor no válido'"
+}
+#88
+231.94 s
+resultado
+ id inexistente
+#89
+239.02 s
+decision
+ escribir: Corrijo el teléfono del paciente que tiene un dígito extra (7783 -> 7788)
+{
+ "accion": "escribir",
+ "x": 240,
+ "y": 273,
+ "texto": "312 444 7788",
+ "por_que": "Corrijo el teléfono del paciente que tiene un dígito extra (7783 -> 7788)"
+}
+#90
+241.97 s
+pantalla
+ -- uevo paciente
+#91
+241.98 s
+resultado
+ escribí '312 444 7788' en el campo 'Número de afiliación' (en 240,273). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#92
+250.25 s
+decision
+ escribir: Escribo el teléfono del paciente en el campo Teléfono que está vacío y muestra 'Valor no válido'
+{
+ "accion": "escribir",
+ "x": 240,
+ "y": 273,
+ "texto": "3124447788",
+ "por_que": "Escribo el teléfono del paciente en el campo Teléfono que está vacío y muestra 'Valor no válido'"
+}
+#93
+253.08 s
+pantalla
+ -- uevo paciente
+#94
+253.08 s
+resultado
+ escribí '3124447788' en el campo '04/05/2015' (en 240,273). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y (sin cambios visibles en esa zona; mira la captura)
+#95
+259.39 s
+decision
+ escribir: Escribo el teléfono del paciente en el campo Teléfono * que está vacío y es obligatorio
+{
+ "accion": "escribir",
+ "x": 240,
+ "y": 273,
+ "texto": "312 444 7788",
+ "por_que": "Escribo el teléfono del paciente en el campo Teléfono * que está vacío y es obligatorio"
+}
+#96
+262.32 s
+pantalla
+ -- uevo paciente
+#97
+262.32 s
+resultado
+ escribí '312 444 7788' en el campo '04/05/2015' (en 240,273). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y (sin cambios visibles en esa zona; mira la captura)

@@ -1,0 +1,16 @@
+{
+ "id": "C33",
+ "nivel": "facil",
+ "instruccion": "El correo de Patricia Elena Ortiz Rueda quedó mal escrito. El correcto es patricia.ortiz@gmail.com.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pacientes",
+   "id": "P-0033",
+   "campo": "correo",
+   "accion": "update",
+   "valor": "patricia.ortiz@gmail.com"
+  }
+ ],
+ "lista_blanca": []
+}

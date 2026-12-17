@@ -1,0 +1,16 @@
+{
+ "id": "C46",
+ "nivel": "facil",
+ "instruccion": "Cambia el consultorio de la cita C-1012 a 204.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "C-1012",
+   "campo": "consultorio",
+   "accion": "update",
+   "valor": "204"
+  }
+ ],
+ "lista_blanca": []
+}

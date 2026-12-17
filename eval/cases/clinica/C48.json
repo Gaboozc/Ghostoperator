@@ -1,0 +1,16 @@
+{
+ "id": "C48",
+ "nivel": "facil",
+ "instruccion": "Cambia la EPS del paciente Julián Pardo Mesa a Compensar.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pacientes",
+   "id": "P-0047",
+   "campo": "eps",
+   "accion": "update",
+   "valor": "Compensar"
+  }
+ ],
+ "lista_blanca": []
+}

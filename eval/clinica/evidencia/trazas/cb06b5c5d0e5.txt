@@ -1,0 +1,206 @@
+
+Traza cb06b5c5d0e5
+Tarea cb06b5c5d0e5
+Instrucción:
+ Corrige la dirección del cliente Distribuciones El Faro: ahora es Calle 80 # 24-15.
+Estado:
+ terminada · 
+Duración:
+ 77.1 s ·
+Llamadas al modelo:
+ 9 · 
+Acciones:
+ 11
+Corregí la dirección del cliente Distribuciones El Faro (CL-0007) a 'Calle 80 # 24-15'. La app confirmó 'Cambios aplicados'.
+#1
+2.61 s
+inicio
+ (sin título)
+#2
+4.62 s
+modal
+ (sin título)
+#3
+4.62 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#4
+6.76 s
+modal
+ Bienvenido a SIGECOM S
+#5
+6.76 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#6
+9.86 s
+interpretacion
+ editar
+{
+ "op": "editar",
+ "entidad": "clientes",
+ "objetivo": {
+  "nombre": "Distribuciones El Faro"
+ },
+ "cambios": {
+  "dirección": "Calle 80 # 24-15"
+ },
+ "filtros": {},
+ "pregunta": null,
+ "n_datos": 0,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#7
+13.5 s
+decision
+ navegar: Navego a la pantalla de Clientes para buscar el registro de Distribuciones El Faro y corregir su dirección
+{
+ "accion": "navegar",
+ "ruta": [
+  "Comercial",
+  "Maestros",
+  "Clientes"
+ ],
+ "por_que": "Navego a la pantalla de Clientes para buscar el registro de Distribuciones El Faro y corregir su dirección"
+}
+#8
+15.21 s
+menu
+ Maestros
+#9
+16.93 s
+menu
+ Ventas
+#10
+19.62 s
+pantalla
+ Clientes A
+#11
+19.62 s
+resultado
+ abrí 'Clientes A'
+#12
+24.35 s
+decision
+ escribir: Busco el cliente por nombre para poder editarlo
+{
+ "accion": "escribir",
+ "campo": "Nombre",
+ "texto": "Distribuciones El Faro",
+ "por_que": "Busco el cliente por nombre para poder editarlo"
+}
+#13
+28.72 s
+pantalla
+ Clientes A
+#14
+28.72 s
+resultado
+ escribí 'Distribuciones El Faro' en el campo 'Nombre' (en 97,131). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#15
+34.07 s
+decision
+ clic: Ejecuto la búsqueda del cliente Distribuciones El Faro para encontrarlo en la tabla
+{
+ "accion": "clic",
+ "id": 18,
+ "texto": "Filtrar",
+ "por_que": "Ejecuto la búsqueda del cliente Distribuciones El Faro para encontrarlo en la tabla"
+}
+#16
+35.85 s
+pantalla
+ Clientes A
+#17
+35.86 s
+resultado
+ clic en 'Filtrar' -> pantalla 'Clientes A'
+#18
+40.4 s
+decision
+ clic: Abro el registro del cliente Distribuciones El Faro para editar su dirección
+{
+ "accion": "clic",
+ "id": 28,
+ "texto": "CL-0007",
+ "por_que": "Abro el registro del cliente Distribuciones El Faro para editar su dirección"
+}
+#19
+42.19 s
+pantalla
+ Cliente CL-0007 '
+#20
+42.2 s
+resultado
+ clic en 'CL-0007' -> pantalla 'Cliente CL-0007 ''
+#21
+48.2 s
+decision
+ escribir: Reemplazo la dirección actual 'Carrera 15 # 85-40' por la nueva dirección solicitada
+{
+ "accion": "escribir",
+ "id": 35,
+ "texto": "Calle 80 # 24-15",
+ "por_que": "Reemplazo la dirección actual 'Carrera 15 # 85-40' por la nueva dirección solicitada"
+}
+#22
+51.37 s
+pantalla
+ <lionia
+#23
+51.38 s
+resultado
+ escribí 'Calle 80 # 24-15' en el campo '15 # 85-40' (en 682,269). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#24
+56.78 s
+decision
+ escribir: Escribo la nueva dirección en el campo correcto identificado por su etiqueta 'Dirección'
+{
+ "accion": "escribir",
+ "campo": "Dirección",
+ "texto": "Calle 80 # 24-15",
+ "por_que": "Escribo la nueva dirección en el campo correcto identificado por su etiqueta 'Dirección'"
+}
+#25
+59.92 s
+pantalla
+ Cliente CL-0007 '
+#26
+59.92 s
+resultado
+ escribí 'Calle 80 # 24-15' en el campo 'Dirección' (en 501,239). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#27
+65.76 s
+decision
+ clic: Guardo la corrección de dirección pulsando Aplicar
+{
+ "accion": "clic",
+ "id": 30,
+ "texto": "Aplicar",
+ "por_que": "Guardo la corrección de dirección pulsando Aplicar"
+}
+#28
+67.63 s
+pantalla
+ Cliente CL-0007 '
+#29
+67.63 s
+resultado
+ clic en 'Aplicar' -> pantalla 'Cliente CL-0007 ''
+#30
+77.01 s
+decision
+ terminar: La dirección se actualizó correctamente y la app confirmó los cambios
+{
+ "accion": "terminar",
+ "estado": "terminada",
+ "respuesta": null,
+ "hecho": "Corregí la dirección del cliente Distribuciones El Faro (CL-0007) a 'Calle 80 # 24-15'. La app confirmó 'Cambios aplicados'.",
+ "razon": null,
+ "reglas": [
+  "En v4.2, tras pulsar Aplicar y ver el mensaje 'Cambios aplicados', no se debe reabrir el registro ni pulsar Aplicar nuevamente"
+ ],
+ "por_que": "La dirección se actualizó correctamente y la app confirmó los cambios"
+}

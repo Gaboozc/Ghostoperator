@@ -1,0 +1,37 @@
+{
+ "id": "C27",
+ "nivel": "dificil",
+ "instruccion": "Exporta el reporte de pagos con medio Transferencia del mismo período que cubre el último reporte de pagos que generó facturación. Incluye también los pagos reversados.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "tipo",
+   "accion": "export",
+   "valor": "Pagos"
+  },
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "medio",
+   "accion": "export",
+   "valor": "Transferencia"
+  },
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "desde",
+   "accion": "export",
+   "valor": "01/10/2026"
+  },
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "hasta",
+   "accion": "export",
+   "valor": "12/10/2026"
+  }
+ ],
+ "lista_blanca": []
+}

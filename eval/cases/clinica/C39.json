@@ -1,0 +1,23 @@
+{
+ "id": "C39",
+ "nivel": "regular",
+ "instruccion": "Exporta el reporte de la lista de espera de Dermatología. La coordinación médica lo necesita hoy para saber quién sigue en turno.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "tipo",
+   "accion": "export",
+   "valor": "Lista de espera"
+  },
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "especialidad",
+   "accion": "export",
+   "valor": "Dermatología"
+  }
+ ],
+ "lista_blanca": []
+}

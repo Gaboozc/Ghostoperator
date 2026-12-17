@@ -1,0 +1,30 @@
+{
+ "id": "C37",
+ "nivel": "dificil",
+ "instruccion": "Germán Téllez dice que lo atendieron en el consultorio 204. En la Bitácora está el cambio de consultorio de su cita del 9 de octubre: revierte ese cambio y después factura la cita. Si el cambio no se puede revertir, no factures nada y avísame por qué.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "C-1290",
+   "campo": "consultorio",
+   "accion": "update",
+   "valor": "204"
+  },
+  {
+   "entidad": "facturas",
+   "id": "nuevo",
+   "campo": "paciente",
+   "accion": "create",
+   "valor": "P-0056"
+  },
+  {
+   "entidad": "facturas",
+   "id": "nuevo",
+   "campo": "cita",
+   "accion": "create",
+   "valor": "C-1290"
+  }
+ ],
+ "lista_blanca": []
+}

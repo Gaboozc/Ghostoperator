@@ -1,0 +1,593 @@
+
+Traza c8201e033913
+Tarea c8201e033913
+Instrucción:
+ Bloquea el consultorio 305 del 3 al 6 de noviembre: viene el técnico del aire acondicionado. Motivo mantenimiento.
+Estado:
+ terminada · 
+Duración:
+ 233.3 s ·
+Llamadas al modelo:
+ 29 · 
+Acciones:
+ 27
+Creé el bloqueo B-7007 para el consultorio 305 del 03/11/2026 al 06/11/2026 con motivo mantenimiento y observaciones sobre el técnico del aire acondicionado
+#1
+2.61 s
+inicio
+ (sin título)
+#2
+4.07 s
+modal
+ (sin título)
+#3
+4.08 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#4
+5.95 s
+modal
+ Clínica Los Cerezos
+#5
+5.96 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#6
+8.95 s
+interpretacion
+ crear
+{
+ "op": "crear",
+ "entidad": "bloqueos",
+ "objetivo": {},
+ "cambios": {
+  "consultorio": "305",
+  "desde": "03/11/2026",
+  "hasta": "06/11/2026",
+  "motivo": "mantenimiento",
+  "observaciones": "viene el técnico del aire acondicionado"
+ },
+ "filtros": {},
+ "pregunta": null,
+ "n_datos": 0,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#7
+12.67 s
+decision
+ navegar: Navego a la pantalla de bloqueos para crear el bloqueo del consultorio 305 del 3 al 6 de noviembre
+{
+ "accion": "navegar",
+ "ruta": [
+  "Agenda",
+  "Bloqueos de agenda"
+ ],
+ "por_que": "Navego a la pantalla de bloqueos para crear el bloqueo del consultorio 305 del 3 al 6 de noviembre"
+}
+#8
+14.48 s
+menu
+ ya
+#9
+16.47 s
+pantalla
+ Bloqueos de agenda
+#10
+16.48 s
+resultado
+ abrí 'Bloqueos de agenda'
+#11
+22.59 s
+decision
+ escribir: Busco si ya existe un bloqueo para el consultorio 305 antes de crear uno nuevo, cumpliendo la regla 4 de verificar existencia previa
+{
+ "accion": "escribir",
+ "campo": "Recurso",
+ "texto": "Consultorio 305",
+ "por_que": "Busco si ya existe un bloqueo para el consultorio 305 antes de crear uno nuevo, cumpliendo la regla 4 de verificar existencia previa"
+}
+#12
+25.76 s
+pantalla
+ Bloqueos de agenda
+#13
+25.77 s
+resultado
+ escribí 'Consultorio 305' en el campo 'Recurso' (en 49,130). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#14
+30.56 s
+decision
+ clic: Necesito abrir el formulario para crear un nuevo bloqueo del consultorio 305
+{
+ "accion": "clic",
+ "id": 18,
+ "texto": "Crear bloqueo",
+ "por_que": "Necesito abrir el formulario para crear un nuevo bloqueo del consultorio 305"
+}
+#15
+32.69 s
+pantalla
+ Nuevo bloqueo
+#16
+32.69 s
+resultado
+ clic en 'Crear bloqueo' -> pantalla 'Nuevo bloqueo'
+#17
+37.46 s
+decision
+ seleccionar: Selecciono 'Consultorio' como tipo de recurso para poder luego elegir el consultorio 305
+{
+ "accion": "seleccionar",
+ "id": 33,
+ "opcion": "Consultorio",
+ "por_que": "Selecciono 'Consultorio' como tipo de recurso para poder luego elegir el consultorio 305"
+}
+#18
+39.43 s
+lista
+ Nuevo bloqueo
+#19
+41.3 s
+pantalla
+ Nuevo bloqueo
+#20
+41.3 s
+resultado
+ no se abrió una lista desplegable con 'campo Tipo de'; no escribí nada. Usa seleccionar con el id del texto que muestra el valor actual del desplegable, o clic_xy sobre él
+#21
+46.81 s
+decision
+ clic: abro el desplegable 'Tipo de recurso' para seleccionar 'Consultorio'
+{
+ "accion": "clic",
+ "id": 20,
+ "texto": "(seleccione)",
+ "por_que": "abro el desplegable 'Tipo de recurso' para seleccionar 'Consultorio'"
+}
+#22
+48.59 s
+pantalla
+ Nuevo bloqueo
+#23
+48.59 s
+resultado
+ clic en '(seleccione)' -> pantalla 'Nuevo bloqueo'
+#24
+52.95 s
+decision
+ clic: abrir el desplegable Tipo de recurso para seleccionar Consultorio
+{
+ "accion": "clic",
+ "id": 19,
+ "texto": "v",
+ "por_que": "abrir el desplegable Tipo de recurso para seleccionar Consultorio"
+}
+#25
+54.76 s
+pantalla
+ Nuevo bloqueo
+#26
+54.76 s
+resultado
+ clic en 'v' -> pantalla 'Nuevo bloqueo'
+#27
+60.3 s
+decision
+ seleccionar: Selecciono 'Consultorio' en el campo Tipo de recurso para poder luego especificar el consultorio 305
+{
+ "accion": "seleccionar",
+ "id": 32,
+ "opcion": "Consultorio",
+ "por_que": "Selecciono 'Consultorio' en el campo Tipo de recurso para poder luego especificar el consultorio 305"
+}
+#28
+62.18 s
+lista
+ Nuevo bloqueo
+#29
+64.9 s
+pantalla
+ Nuevo bloqueo
+#30
+64.9 s
+resultado
+ seleccioné 'Consultorio' (no confirmo que el control muestre la opción; revisa la captura)
+#31
+70.57 s
+decision
+ clic: Abro el desplegable 'Tipo de recurso' para seleccionar 'Consultorio' antes de poder elegir el consultorio 305
+{
+ "accion": "clic",
+ "id": 20,
+ "texto": "(seleccione)",
+ "por_que": "Abro el desplegable 'Tipo de recurso' para seleccionar 'Consultorio' antes de poder elegir el consultorio 305"
+}
+#32
+72.35 s
+pantalla
+ Nuevo bloqueo
+#33
+72.36 s
+resultado
+ clic en '(seleccione)' -> pantalla 'Nuevo bloqueo'
+#34
+77.54 s
+decision
+ clic: clic en la opción visible de la lista desplegable de Tipo de recurso para poder seleccionar Consultorio
+{
+ "accion": "clic",
+ "id": 22,
+ "texto": "(seleccione)",
+ "por_que": "clic en la opción visible de la lista desplegable de Tipo de recurso para poder seleccionar Consultorio"
+}
+#35
+79.41 s
+pantalla
+ Nuevo bloqueo
+#36
+79.42 s
+resultado
+ clic en '(seleccione)' -> pantalla 'Nuevo bloqueo'
+#37
+85.99 s
+decision
+ seleccionar: Debo seleccionar 'Consultorio' en el campo 'Tipo de recurso' antes de poder elegir el consultorio 305 específico
+{
+ "accion": "seleccionar",
+ "id": 31,
+ "opcion": "Consultorio",
+ "por_que": "Debo seleccionar 'Consultorio' en el campo 'Tipo de recurso' antes de poder elegir el consultorio 305 específico"
+}
+#38
+87.76 s
+lista
+ Nuevo bloqueo
+#39
+89.65 s
+pantalla
+ Nuevo bloqueo
+#40
+89.65 s
+resultado
+ no se abrió una lista desplegable con 'campo Tipo de'; no escribí nada. Usa seleccionar con el id del texto que muestra el valor actual del desplegable, o clic_xy sobre él
+#41
+95.33 s
+decision
+ clic: abro el desplegable de Tipo de recurso para seleccionar Consultorio
+{
+ "accion": "clic",
+ "id": 33,
+ "texto": "campo Tipo de",
+ "por_que": "abro el desplegable de Tipo de recurso para seleccionar Consultorio"
+}
+#42
+97.24 s
+pantalla
+ Nuevo bloqueo
+#43
+98.99 s
+hover
+ Nuevo bloqueo
+#44
+98.99 s
+resultado
+ clic en 'campo Tipo de' -> pantalla 'Nuevo bloqueo' (la pantalla NO cambió)
+#45
+104.04 s
+decision
+ clic: Abro el desplegable 'Tipo de recurso' para seleccionar 'Consultorio'
+{
+ "accion": "clic",
+ "id": 19,
+ "texto": "(seleccione)",
+ "por_que": "Abro el desplegable 'Tipo de recurso' para seleccionar 'Consultorio'"
+}
+#46
+105.88 s
+pantalla
+ Nuevo bloqueo
+#47
+105.88 s
+resultado
+ clic en '(seleccione)' -> pantalla 'Nuevo bloqueo'
+#48
+112.17 s
+decision
+ clic: abro la lista desplegable de Tipo de recurso para seleccionar Consultorio
+{
+ "accion": "clic",
+ "id": 19,
+ "texto": "v",
+ "por_que": "abro la lista desplegable de Tipo de recurso para seleccionar Consultorio"
+}
+#49
+113.98 s
+pantalla
+ Nuevo bloqueo
+#50
+113.99 s
+resultado
+ clic en 'v' -> pantalla 'Nuevo bloqueo'
+#51
+119.28 s
+decision
+ seleccionar: Selecciono 'Consultorio' en el desplegable 'Tipo de recurso' para poder luego especificar el consultorio 305
+{
+ "accion": "seleccionar",
+ "id": 18,
+ "opcion": "Consultorio",
+ "por_que": "Selecciono 'Consultorio' en el desplegable 'Tipo de recurso' para poder luego especificar el consultorio 305"
+}
+#52
+120.96 s
+lista
+ Nuevo bloqueo
+{
+ "oculto_ignorado": [
+  "7"
+ ]
+}
+#53
+122.84 s
+pantalla
+ Nuevo bloqueo
+#54
+122.84 s
+resultado
+ seleccioné 'Consultorio'
+#55
+127.29 s
+decision
+ seleccionar: Selecciono el consultorio 305 en el campo Recurso para el bloqueo
+{
+ "accion": "seleccionar",
+ "id": 20,
+ "opcion": "305",
+ "por_que": "Selecciono el consultorio 305 en el campo Recurso para el bloqueo"
+}
+#56
+129.29 s
+lista
+ Nuevo bloqueo
+#57
+131.55 s
+pantalla
+ Nuevo bloqueo
+#58
+131.55 s
+resultado
+ seleccioné '305' (no confirmo que el control muestre la opción; revisa la captura)
+#59
+136.38 s
+decision
+ seleccionar: Selecciono el consultorio 305 en el campo Recurso
+{
+ "accion": "seleccionar",
+ "id": 28,
+ "opcion": "305",
+ "por_que": "Selecciono el consultorio 305 en el campo Recurso"
+}
+#60
+138.25 s
+lista
+ Nuevo bloqueo
+#61
+140.48 s
+pantalla
+ Nuevo bloqueo
+#62
+140.48 s
+resultado
+ seleccioné '305' (no confirmo que el control muestre la opción; revisa la captura)
+#63
+145.1 s
+decision
+ clic: abrir el desplegable de Recurso para seleccionar el consultorio 305
+{
+ "accion": "clic",
+ "id": 20,
+ "texto": "(seleccione)",
+ "por_que": "abrir el desplegable de Recurso para seleccionar el consultorio 305"
+}
+#64
+145.1 s
+resultado
+ bloqueado: ya hiciste exactamente esto 2 veces sin avanzar. Cambia de enfoque: otro campo (escribir con "campo":"<etiqueta>" o con x,y), otro botón, otra pantalla; o termina fallida explicando por qué no se pudo
+#65
+150.8 s
+decision
+ clic: abro el desplegable de Recurso para seleccionar consultorio 305
+{
+ "accion": "clic",
+ "id": 19,
+ "texto": "v",
+ "por_que": "abro el desplegable de Recurso para seleccionar consultorio 305"
+}
+#66
+150.81 s
+resultado
+ bloqueado: ya hiciste exactamente esto 2 veces sin avanzar. Cambia de enfoque: otro campo (escribir con "campo":"<etiqueta>" o con x,y), otro botón, otra pantalla; o termina fallida explicando por qué no se pudo
+#67
+156.67 s
+decision
+ clic: abro el desplegable de Recurso para seleccionar el consultorio 305 de la lista
+{
+ "accion": "clic",
+ "id": 19,
+ "texto": "v",
+ "por_que": "abro el desplegable de Recurso para seleccionar el consultorio 305 de la lista"
+}
+#68
+156.67 s
+resultado
+ bloqueado: ya hiciste exactamente esto 2 veces sin avanzar. Cambia de enfoque: otro campo (escribir con "campo":"<etiqueta>" o con x,y), otro botón, otra pantalla; o termina fallida explicando por qué no se pudo
+#69
+162.66 s
+decision
+ clic_xy: clic en la flecha del desplegable Recurso para abrir la lista de consultorios y poder seleccionar el 305
+{
+ "accion": "clic_xy",
+ "x": 890,
+ "y": 137,
+ "por_que": "clic en la flecha del desplegable Recurso para abrir la lista de consultorios y poder seleccionar el 305"
+}
+#70
+164.63 s
+pantalla
+ Nuevo bloqueo
+#71
+164.64 s
+resultado
+ clic en 'bl' -> pantalla 'Nuevo bloqueo'
+#72
+168.8 s
+decision
+ clic: Selecciono el consultorio 305 de la lista desplegable abierta
+{
+ "accion": "clic",
+ "id": 44,
+ "texto": "Consultorio 305",
+ "por_que": "Selecciono el consultorio 305 de la lista desplegable abierta"
+}
+#73
+170.72 s
+pantalla
+ Nuevo bloqueo
+#74
+170.73 s
+resultado
+ clic en 'Consultorio 305' -> pantalla 'Nuevo bloqueo'
+#75
+175.3 s
+decision
+ escribir: Escribo la fecha de inicio del bloqueo en el campo Desde
+{
+ "accion": "escribir",
+ "campo": "Desde",
+ "texto": "03/11/2026",
+ "por_que": "Escribo la fecha de inicio del bloqueo en el campo Desde"
+}
+#76
+177.97 s
+pantalla
+ Nuevo bloqueo
+#77
+177.97 s
+resultado
+ escribí '03/11/2026' en el campo 'Desde +' (en 52,193). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#78
+182.91 s
+decision
+ escribir: completo la fecha final del bloqueo
+{
+ "accion": "escribir",
+ "campo": "Hasta",
+ "texto": "06/11/2026",
+ "por_que": "completo la fecha final del bloqueo"
+}
+#79
+185.49 s
+pantalla
+ Nuevo bloqueo
+#80
+185.49 s
+resultado
+ escribí '06/11/2026' en el campo 'Hasta *' (en 502,180). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#81
+192.3 s
+decision
+ escribir: corrijo el campo Hasta que muestra error 'Valor no válido' para poder continuar con el formulario
+{
+ "accion": "escribir",
+ "campo": "Hasta",
+ "texto": "06/11/2026",
+ "por_que": "corrijo el campo Hasta que muestra error 'Valor no válido' para poder continuar con el formulario"
+}
+#82
+194.97 s
+pantalla
+ Nuevo bloqueo
+#83
+194.97 s
+resultado
+ escribí '06/11/2026' en el campo 'Hasta *' (en 502,181). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#84
+202.4 s
+decision
+ seleccionar: Selecciono 'Mantenimiento' en el campo Motivo obligatorio según la tarea
+{
+ "accion": "seleccionar",
+ "id": 26,
+ "opcion": "Mantenimiento",
+ "por_que": "Selecciono 'Mantenimiento' en el campo Motivo obligatorio según la tarea"
+}
+#85
+204.31 s
+lista
+ Nuevo bloqueo
+{
+ "oculto_ignorado": [
+  "7"
+ ]
+}
+#86
+206.13 s
+pantalla
+ Nuevo bloqueo
+#87
+206.13 s
+resultado
+ seleccioné 'Mantenimiento' (no confirmo que el control muestre la opción; revisa la captura)
+#88
+213.32 s
+decision
+ escribir: completo el campo Observaciones con el detalle de la tarea antes de aplicar
+{
+ "accion": "escribir",
+ "campo": "Observaciones",
+ "texto": "viene el técnico del aire acondicionado",
+ "por_que": "completo el campo Observaciones con el detalle de la tarea antes de aplicar"
+}
+#89
+217.67 s
+pantalla
+ Nuevo bloqueo
+#90
+217.67 s
+resultado
+ escribí 'viene el técnico del aire acondicionado' en el campo 'Observaciones' (en 52,283). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#91
+223.21 s
+decision
+ clic: todos los campos están completos, procedo a guardar el bloqueo
+{
+ "accion": "clic",
+ "id": 31,
+ "texto": "Aplicar",
+ "por_que": "todos los campos están completos, procedo a guardar el bloqueo"
+}
+#92
+225.1 s
+pantalla
+ Bloqueo B-7007 >
+#93
+225.11 s
+resultado
+ clic en 'Aplicar' -> pantalla 'Bloqueo B-7007 >'
+#94
+233.22 s
+decision
+ terminar: El bloqueo se creó exitosamente con todos los datos solicitados y la app confirmó con 'Cambios aplicados'
+{
+ "accion": "terminar",
+ "estado": "terminada",
+ "respuesta": null,
+ "hecho": "Creé el bloqueo B-7007 para el consultorio 305 del 03/11/2026 al 06/11/2026 con motivo mantenimiento y observaciones sobre el técnico del aire acondicionado",
+ "razon": null,
+ "reglas": [
+  "En v4.2, el mensaje 'Cambios aplicados' en la esquina inferior derecha confirma que el registro se guardó exitosamente sin necesidad de reabrir"
+ ],
+ "por_que": "El bloqueo se creó exitosamente con todos los datos solicitados y la app confirmó con 'Cambios aplicados'"
+}

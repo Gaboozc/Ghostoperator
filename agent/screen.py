@@ -93,6 +93,11 @@ class ScreenState:
         for e in cands:
             if t and t in norm(e.text):
                 return e
+        # el OCR parte un botón en dos frases ("Crear" | "pago"): se prueban pares vecinos de la misma línea
+        for a in cands:
+            for b in cands:
+                if b is not a and abs(a.cy - b.cy) <= 4 and 0 <= b.x - a.x2 <= 20 and norm(a.text + " " + b.text) == t:
+                    return Element(a.id, f"{a.text} {b.text}", a.x, min(a.y, b.y), b.x2, max(a.y2, b.y2), a.role)
         return None
 
     def find_all(self, text: str) -> list[Element]:
@@ -231,12 +236,14 @@ def build_state(img: Image.Image) -> ScreenState:
         if m:
             hoy = m.group(1)
 
-    table = parse_table(line_phrases)
+    table = parse_table(line_phrases, L)
     table_ys = set(table.row_y + [table.header_y]) if table else set()
 
     eid = 0
     for i, phrases in enumerate(line_phrases):
         for p in phrases:
+            if i != menu_idx:
+                p = _trim_ui_phrase(p)
             text = p.text.strip("|_[] ").strip()  # bordes de cajas que el OCR lee como '|'
             if not text:
                 continue
@@ -278,7 +285,18 @@ def build_state(img: Image.Image) -> ScreenState:
                        view=view, dark=dark)
 
 
-UI_WORDS = ("exportar", "filtrar", "limpiar", "guardar", "siguiente", "entendido")
+UI_WORDS = ("exportar", "filtrar", "limpiar", "guardar", "siguiente", "entendido", "aplicar")
+
+
+def _trim_ui_phrase(p: Phrase) -> Phrase:
+    """El OCR pega basura corta a un botón ('ES Filtrar', '— Aplicar'): la caja de la frase queda corrida y el clic en su
+    centro cae fuera del botón. Si la frase es un botón conocido más tokens de 1-3 letras, queda solo la palabra del botón."""
+    if len(p.words) < 2:
+        return p
+    ui = [w for w in p.words if norm(fix_ui_word(w.text)) in UI_WORDS]
+    if len(ui) == 1 and all(len(norm(w.text).replace(" ", "")) <= 3 for w in p.words if w is not ui[0]):
+        return Phrase([ui[0]])
+    return p
 
 
 def fix_ui_word(text: str) -> str:
@@ -380,8 +398,9 @@ def field_right(L: np.ndarray, e: Element) -> Optional[tuple[int, int, int, int]
     return None
 
 
-def parse_table(line_phrases: list[list[Phrase]]) -> Optional[Table]:
-    """Encuentra la tabla principal: un encabezado con >= 3 columnas y filas alineadas debajo."""
+def parse_table(line_phrases: list[list[Phrase]], L: Optional[np.ndarray] = None) -> Optional[Table]:
+    """Encuentra la tabla principal: un encabezado con >= 3 columnas y filas alineadas debajo (sin contar una fila de
+    etiquetas de formulario con sus cajas, que se alinea igual)."""
     cells_per_line = []
     for phrases in line_phrases:
         merged = _merge_cells(phrases)
@@ -392,14 +411,22 @@ def parse_table(line_phrases: list[list[Phrase]]) -> Optional[Table]:
         if len(header) < 3:
             continue
         hx = [c.x for c in header]
-        rows = []
+        rows, pending = [], []
         for j in range(i + 1, len(cells_per_line)):
             cells = cells_per_line[j]
             aligned = [c for c in cells if any(abs(c.x - x) <= 14 for x in hx)]
             if len(aligned) >= max(2, len(header) - 2) and len(aligned) >= 0.6 * len(cells):
-                rows.append(j)
+                rows += pending + [j]
+                pending = []
+            elif rows and len(pending) < 2 and cells and abs(cells[0].x - hx[0]) <= 14:
+                # el OCR pega celdas vecinas en una fila suelta: no corta la tabla si las siguientes vuelven a alinearse
+                pending.append(j)
             elif rows:
                 break
+        # en un formulario de varias filas la "tabla" puede ser valores arriba y etiquetas abajo, y con valores escritos
+        # las filas de etiquetas y de cajas se alinean en varias "filas": se miran el encabezado y la primera fila
+        if rows and L is not None and (_is_form_row(L, line_phrases[i]) or _is_form_row(L, line_phrases[rows[0]])):
+            continue
         if rows and (best is None or len(rows) > len(best[1])):
             best = (i, rows)
     if not best:
@@ -417,6 +444,32 @@ def parse_table(line_phrases: list[list[Phrase]]) -> Optional[Table]:
         records.append(rec)
         ys.append(cells_per_line[j][0].cy)
     return Table(cols, col_x, records, ys, header[0].cy)
+
+
+def _is_form_row(L: np.ndarray, header: list[Phrase]) -> bool:
+    """Una fila de etiquetas con sus cajas debajo ("Paciente *  Concepto *  Valor *") se alinea como una tabla de una
+    fila: sus etiquetas quedaban como encabezados y el agente no encontraba ningún campo donde escribir. Es formulario
+    si bajo la mayoría de los "encabezados" hay una caja de campo."""
+    boxes = sum(_box_under(L, p.x, p.y2) for p in header)
+    return boxes >= max(2, len(header) // 2 + 1)
+
+
+def _box_under(L: np.ndarray, x: int, y2: int) -> bool:
+    """¿Hay una caja (campo o desplegable, con o sin texto dentro) justo bajo una etiqueta que empieza en x? Bordes
+    arriba y abajo, y el borde izquierdo alineado con la etiqueta: en una tabla el texto del encabezado queda unos 7 px
+    a la derecha de la línea de la columna, en un formulario la etiqueta y su caja empiezan juntas."""
+    H, W = L.shape
+    xa, xb = max(0, x), min(W, x + 80)
+    line = lambda y: 0 <= y < H and float((L[y, xa:xb] < 215).mean()) > 0.9
+    top = next((y for y in range(y2 + 2, y2 + 15) if line(y)), None)
+    if top is None:
+        return False
+    bottom = next((y for y in range(top + 12, top + 41) if line(y)), None)
+    if bottom is None:
+        return False
+    # borde izquierdo: una misma columna oscura de arriba abajo junto a la etiqueta (las letras de una celda no la forman)
+    mid = L[top + 2:bottom - 1, max(0, x - 3):x + 2]
+    return mid.size > 0 and bool(((mid < 215).mean(axis=0) > 0.9).any())
 
 
 def _merge_cells(phrases: list[Phrase]) -> list[Phrase]:

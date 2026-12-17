@@ -1,0 +1,58 @@
+{
+ "id": "C35",
+ "nivel": "dificil",
+ "instruccion": "Agéndale a Carlos Andres Nunez Vargas, cédula 80444555, una consulta de dermatología con la Dra. Gómez el jueves 15 de octubre a las 3:20 p. m. Si su EPS cubre dermatología, que vaya por la EPS. Si no la cubre, agéndala como particular y escribe en observaciones: Paga particular, EPS no cubre.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "paciente",
+   "accion": "create",
+   "valor": "P-0027"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "medico",
+   "accion": "create",
+   "valor": "Dra. Lucía Gómez Herrera"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "servicio",
+   "accion": "create",
+   "valor": "Consulta dermatología"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "fecha",
+   "accion": "create",
+   "valor": "15/10/2026"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "hora",
+   "accion": "create",
+   "valor": "15:20"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "pago",
+   "accion": "create",
+   "valor": "Particular"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "observaciones",
+   "accion": "create",
+   "valor": "Paga particular, EPS no cubre"
+  }
+ ],
+ "lista_blanca": []
+}

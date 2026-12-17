@@ -1,0 +1,71 @@
+{
+ "id": "C11",
+ "nivel": "dificil",
+ "instruccion": "Silvia Patiño canceló su cita de dermatología del 15 de octubre. Cancélala con motivo Solicitud del paciente y dale ese cupo al primero de la lista de espera de Dermatología, por su EPS.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "C-1505",
+   "campo": "estado",
+   "accion": "update",
+   "valor": "Cancelada"
+  },
+  {
+   "entidad": "citas",
+   "id": "C-1505",
+   "campo": "motivo_cancelacion",
+   "accion": "update",
+   "valor": "Solicitud del paciente"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "paciente",
+   "accion": "create",
+   "valor": "P-0053"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "medico",
+   "accion": "create",
+   "valor": "Dra. Lucía Gómez Herrera"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "servicio",
+   "accion": "create",
+   "valor": "Consulta dermatología"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "fecha",
+   "accion": "create",
+   "valor": "15/10/2026"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "hora",
+   "accion": "create",
+   "valor": "11:00"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "pago",
+   "accion": "create",
+   "valor": "EPS"
+  }
+ ],
+ "lista_blanca": [
+  {
+   "entidad": "lista_espera",
+   "id": "E-6001",
+   "campo": "estado"
+  }
+ ]
+}

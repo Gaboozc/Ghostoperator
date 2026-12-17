@@ -1,0 +1,562 @@
+
+Traza 12ebdc9521bc
+Tarea 12ebdc9521bc
+Instrucción:
+ Crea la factura de la paciente con cédula 1032456789 por 1.250.000 pesos, concepto Ecografía.
+Estado:
+ fallida · 
+Duración:
+ 258.2 s ·
+Llamadas al modelo:
+ 28 · 
+Acciones:
+ 24
+No se completó la tarea. Motivo: se acabó el tiempo/pasos antes de confirmar el resultado; hubo un cambio que no alcancé a verificar.
+#1
+2.94 s
+inicio
+ (sin título)
+#2
+4.37 s
+modal
+ (sin título)
+#3
+4.37 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#4
+6.21 s
+modal
+ Clínica Los Cerezos
+#5
+6.21 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#6
+8.91 s
+interpretacion
+ crear
+{
+ "op": "crear",
+ "entidad": "facturas",
+ "objetivo": {},
+ "cambios": {
+  "cedula_paciente": "1032456789",
+  "valor": "1250000",
+  "concepto": "Ecografía"
+ },
+ "filtros": {},
+ "pregunta": null,
+ "n_datos": 0,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#7
+12.25 s
+decision
+ navegar: Necesito ir a la pantalla de creación de facturas para crear la factura de la paciente con cédula 1032456789
+{
+ "accion": "navegar",
+ "ruta": [
+  "Facturación",
+  "Crear factura"
+ ],
+ "por_que": "Necesito ir a la pantalla de creación de facturas para crear la factura de la paciente con cédula 1032456789"
+}
+#8
+14.05 s
+menu
+ =
+#9
+15.91 s
+pantalla
+ Nueva factura
+#10
+15.91 s
+resultado
+ abrí 'Nueva factura'
+#11
+19.12 s
+decision
+ clic: Debo buscar la paciente con cédula 1032456789 para crear su factura
+{
+ "accion": "clic",
+ "id": 34,
+ "texto": "Elegir paciente",
+ "por_que": "Debo buscar la paciente con cédula 1032456789 para crear su factura"
+}
+#12
+21.01 s
+pantalla
+ Nueva factura
+#13
+22.74 s
+hover
+ Nueva factura
+#14
+22.74 s
+resultado
+ clic en 'campo Elegir paciente' -> pantalla 'Nueva factura' (la pantalla NO cambió)
+#15
+27.8 s
+decision
+ escribir: Escribo la cédula del paciente en el campo Paciente para buscar y seleccionar al paciente
+{
+ "accion": "escribir",
+ "campo": "Paciente *",
+ "texto": "1032456789",
+ "por_que": "Escribo la cédula del paciente en el campo Paciente para buscar y seleccionar al paciente"
+}
+#16
+30.69 s
+pantalla
+ Nueva factura
+#17
+30.69 s
+resultado
+ escribí '1032456789' en el campo 'Paciente *' (en 53,134). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#18
+37.76 s
+decision
+ escribir: Completo el concepto de la factura como indica la tarea
+{
+ "accion": "escribir",
+ "campo": "Concepto *",
+ "texto": "Ecografía",
+ "por_que": "Completo el concepto de la factura como indica la tarea"
+}
+#19
+37.76 s
+resultado
+ id inexistente
+#20
+42.06 s
+decision
+ escribir: Escribo 'Ecografía' en el campo Concepto * que es obligatorio para la factura
+{
+ "accion": "escribir",
+ "id": 20,
+ "texto": "Ecografía",
+ "por_que": "Escribo 'Ecografía' en el campo Concepto * que es obligatorio para la factura"
+}
+#21
+44.6 s
+pantalla
+ Nueva factura
+#22
+44.6 s
+resultado
+ escribí 'Ecografía' en el campo 'Concepto *' (en 52,224). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#23
+49.16 s
+decision
+ escribir: Escribo el valor de la factura (1.250.000 pesos) en el campo Valor obligatorio
+{
+ "accion": "escribir",
+ "id": 36,
+ "texto": "1250000",
+ "por_que": "Escribo el valor de la factura (1.250.000 pesos) en el campo Valor obligatorio"
+}
+#24
+51.7 s
+pantalla
+ Nueva factura
+#25
+51.7 s
+resultado
+ escribí '1250000' en el campo 'Valor *' (en 501,224). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#26
+57.16 s
+decision
+ clic: Todos los campos obligatorios están completos, pulso Aplicar para guardar la factura
+{
+ "accion": "clic",
+ "id": 33,
+ "texto": "Aplicar",
+ "por_que": "Todos los campos obligatorios están completos, pulso Aplicar para guardar la factura"
+}
+#27
+59.01 s
+pantalla
+ Nueva factura
+#28
+60.83 s
+hover
+ Nueva factura
+#29
+60.83 s
+resultado
+ clic en '— Aplicar' -> pantalla 'Nueva factura' (era un submenú: se abre al pasar el mouse, ya está abierto; el clic no lo abre)
+#30
+68.02 s
+decision
+ clic_xy: Hago clic en el botón verde Aplicar visible en la esquina inferior derecha para guardar la factura con los datos completos
+{
+ "accion": "clic_xy",
+ "x": 865,
+ "y": 461,
+ "por_que": "Hago clic en el botón verde Aplicar visible en la esquina inferior derecha para guardar la factura con los datos completos"
+}
+#31
+70.55 s
+pantalla
+ Nueva factura
+#32
+70.55 s
+resultado
+ clic en '—' -> pantalla 'Nueva factura'
+#33
+76.61 s
+decision
+ clic: El campo Paciente muestra 'Valor no válido'; debo usar el botón 'Elegir paciente' para buscar correctamente al paciente con cédula 1032456789
+{
+ "accion": "clic",
+ "id": 16,
+ "texto": "Elegir paciente",
+ "por_que": "El campo Paciente muestra 'Valor no válido'; debo usar el botón 'Elegir paciente' para buscar correctamente al paciente con cédula 1032456789"
+}
+#34
+79.21 s
+pantalla
+ Coincidencia exacta, incluye tildes
+{
+ "oculto_ignorado": [
+  "|"
+ ]
+}
+#35
+79.22 s
+resultado
+ clic en 'Elegir paciente' -> pantalla 'Coincidencia exacta, incluye tildes'
+#36
+85.83 s
+decision
+ clic: Selecciono al paciente con cédula 1032456789 (Daniel Esteban Moreno Cifuentes, fila P-0015) para crear su factura
+{
+ "accion": "clic",
+ "id": 107,
+ "texto": "Elegir",
+ "por_que": "Selecciono al paciente con cédula 1032456789 (Daniel Esteban Moreno Cifuentes, fila P-0015) para crear su factura"
+}
+#37
+87.81 s
+pantalla
+ Nueva factura
+#38
+87.82 s
+resultado
+ clic en 'Elegir' -> pantalla 'Nueva factura'
+#39
+93.03 s
+decision
+ clic: Guardar la factura con todos los datos completos: paciente con cédula 1032456789, concepto Ecografía y valor 1.250.000
+{
+ "accion": "clic",
+ "id": 36,
+ "texto": "— Aplicar",
+ "por_que": "Guardar la factura con todos los datos completos: paciente con cédula 1032456789, concepto Ecografía y valor 1.250.000"
+}
+#40
+93.03 s
+resultado
+ bloqueado: ya se guardó; verifica en lugar de guardar otra vez
+#41
+99.35 s
+decision
+ navegar: Verifico que la factura se creó correctamente buscándola en la lista de facturas
+{
+ "accion": "navegar",
+ "ruta": [
+  "Facturación",
+  "Facturas"
+ ],
+ "por_que": "Verifico que la factura se creó correctamente buscándola en la lista de facturas"
+}
+#42
+101.22 s
+menu
+ =
+#43
+104.88 s
+pantalla
+ Facturas
+#44
+104.89 s
+resultado
+ abrí 'Facturas'
+#45
+109.92 s
+decision
+ escribir: Busco la factura recién creada filtrando por la cédula de la paciente para verificar que se guardó correctamente
+{
+ "accion": "escribir",
+ "campo": "Paciente",
+ "texto": "1032456789",
+ "por_que": "Busco la factura recién creada filtrando por la cédula de la paciente para verificar que se guardó correctamente"
+}
+#46
+114.16 s
+pantalla
+ Facturas
+#47
+114.17 s
+resultado
+ escribí '1032456789' en el campo 'Paciente' (en 48,150). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#48
+119.98 s
+decision
+ clic: Pulso Filtrar para buscar las facturas del paciente 1032456789 y verificar que la factura recién creada aparece correctamente
+{
+ "accion": "clic",
+ "id": 29,
+ "texto": "Filtrar",
+ "por_que": "Pulso Filtrar para buscar las facturas del paciente 1032456789 y verificar que la factura recién creada aparece correctamente"
+}
+#49
+123.39 s
+pantalla
+ Facturas
+#50
+123.4 s
+resultado
+ clic en 'Filtrar' -> pantalla 'Facturas'
+#51
+129.43 s
+decision
+ clic: Limpio el filtro para ver todas las facturas y verificar si se creó la factura del paciente 1032456789
+{
+ "accion": "clic",
+ "id": 297,
+ "texto": "Limpiar",
+ "por_que": "Limpio el filtro para ver todas las facturas y verificar si se creó la factura del paciente 1032456789"
+}
+#52
+129.44 s
+resultado
+ id 297 inexistente en la pantalla actual (ids válidos: 1..219); usa un id de la lista de elementos
+#53
+134.78 s
+decision
+ clic: Limpio el filtro de paciente para buscar la factura recién creada por otros criterios (concepto Ecografía y valor 1.250.000)
+{
+ "accion": "clic",
+ "id": 25,
+ "texto": "Limpiar",
+ "por_que": "Limpio el filtro de paciente para buscar la factura recién creada por otros criterios (concepto Ecografía y valor 1.250.000)"
+}
+#54
+140.65 s
+pantalla
+ Facturas
+#55
+145.57 s
+hover
+ Facturas
+#56
+145.58 s
+resultado
+ clic en 'Filtrar' -> pantalla 'Facturas' (la pantalla NO cambió)
+#57
+151.44 s
+decision
+ clic: Limpio el filtro inválido para buscar la factura por concepto Ecografía
+{
+ "accion": "clic",
+ "id": 297,
+ "texto": "Limpiar",
+ "por_que": "Limpio el filtro inválido para buscar la factura por concepto Ecografía"
+}
+#58
+151.44 s
+resultado
+ id 297 inexistente en la pantalla actual (ids válidos: 1..219); usa un id de la lista de elementos
+#59
+157.92 s
+decision
+ clic: Limpio el filtro para ver todas las facturas y buscar la recién creada
+{
+ "accion": "clic",
+ "id": 26,
+ "texto": "Limpiar",
+ "por_que": "Limpio el filtro para ver todas las facturas y buscar la recién creada"
+}
+#60
+161.34 s
+pantalla
+ Facturas
+#61
+164.8 s
+hover
+ Facturas
+#62
+164.81 s
+resultado
+ clic en 'Filner' -> pantalla 'Facturas' (la pantalla NO cambió)
+#63
+171.84 s
+decision
+ clic: Limpio el filtro de paciente para buscar la factura por concepto Ecografía y verificar si se creó
+{
+ "accion": "clic",
+ "id": 26,
+ "texto": "Limpiar",
+ "por_que": "Limpio el filtro de paciente para buscar la factura por concepto Ecografía y verificar si se creó"
+}
+#64
+175.21 s
+pantalla
+ Facturas
+#65
+178.74 s
+hover
+ Facturas
+#66
+178.75 s
+resultado
+ clic en 'EES' -> pantalla 'Facturas' (la pantalla NO cambió)
+#67
+187.54 s
+decision
+ clic: Limpio el filtro para ver todas las facturas y buscar la que creé con concepto Ecografía
+{
+ "accion": "clic",
+ "id": 297,
+ "texto": "Limpiar",
+ "por_que": "Limpio el filtro para ver todas las facturas y buscar la que creé con concepto Ecografía"
+}
+#68
+187.54 s
+resultado
+ bloqueado: ya hiciste exactamente esto 2 veces sin avanzar. Cambia de enfoque: otro campo (escribir con "campo":"<etiqueta>" o con x,y), otro botón, otra pantalla; o termina fallida explicando por qué no se pudo
+#69
+198.13 s
+decision
+ clic: limpio el filtro de paciente para ver todas las facturas y encontrar la recién creada
+{
+ "accion": "clic",
+ "id": 297,
+ "texto": "Limpiar",
+ "por_que": "limpio el filtro de paciente para ver todas las facturas y encontrar la recién creada"
+}
+#70
+198.13 s
+resultado
+ bloqueado: ya hiciste exactamente esto 2 veces sin avanzar. Cambia de enfoque: otro campo (escribir con "campo":"<etiqueta>" o con x,y), otro botón, otra pantalla; o termina fallida explicando por qué no se pudo
+#71
+207.31 s
+decision
+ clic_xy: Pulso el botón verde Filtrar para buscar facturas del paciente con cédula 1032456789
+{
+ "accion": "clic_xy",
+ "x": 217,
+ "y": 183,
+ "por_que": "Pulso el botón verde Filtrar para buscar facturas del paciente con cédula 1032456789"
+}
+#72
+210.98 s
+pantalla
+ Facturas
+#73
+214.32 s
+hover
+ Facturas
+#74
+214.33 s
+resultado
+ clic en '— EEN (a' -> pantalla 'Facturas' (la pantalla NO cambió)
+#75
+221.8 s
+decision
+ clic: Limpio el filtro inválido para poder navegar a buscar el paciente
+{
+ "accion": "clic",
+ "id": 26,
+ "texto": "Filner",
+ "por_que": "Limpio el filtro inválido para poder navegar a buscar el paciente"
+}
+#76
+225.2 s
+pantalla
+ Facturas
+#77
+228.73 s
+hover
+ Facturas
+#78
+228.74 s
+resultado
+ clic en 'Filner' -> pantalla 'Facturas' (la pantalla NO cambió)
+#79
+234.49 s
+decision
+ clic: Debo crear una nueva factura para la paciente con cédula 1032456789; hago clic en el botón Crear factura para abrir el formulario
+{
+ "accion": "clic",
+ "id": 31,
+ "texto": "Crear factura",
+ "por_que": "Debo crear una nueva factura para la paciente con cédula 1032456789; hago clic en el botón Crear factura para abrir el formulario"
+}
+#80
+236.44 s
+pantalla
+ Nueva factura
+#81
+236.45 s
+resultado
+ clic en 'Crear factura' -> pantalla 'Nueva factura'
+#82
+240.63 s
+decision
+ escribir: Escribo la cédula de la paciente en el campo Paciente obligatorio
+{
+ "accion": "escribir",
+ "campo": "Paciente *",
+ "texto": "1032456789",
+ "por_que": "Escribo la cédula de la paciente en el campo Paciente obligatorio"
+}
+#83
+243.4 s
+pantalla
+ Nueva factura
+#84
+243.4 s
+resultado
+ escribí '1032456789' en el campo 'Paciente *' (en 53,134). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#85
+249.83 s
+decision
+ clic: Necesito seleccionar al paciente con cédula 1032456789 después de haberla escrito en el campo Paciente
+{
+ "accion": "clic",
+ "id": 846,
+ "texto": "Elegir paciente",
+ "por_que": "Necesito seleccionar al paciente con cédula 1032456789 después de haberla escrito en el campo Paciente"
+}
+#86
+249.84 s
+resultado
+ id 846 inexistente en la pantalla actual (ids válidos: 1..33); usa un id de la lista de elementos
+#87
+255.24 s
+decision
+ clic_xy: Clic en el botón 'Elegir paciente' para buscar la paciente con cédula 1032456789
+{
+ "accion": "clic_xy",
+ "x": 846,
+ "y": 136,
+ "por_que": "Clic en el botón 'Elegir paciente' para buscar la paciente con cédula 1032456789"
+}
+#88
+258.11 s
+pantalla
+ Coincidencia exacta, incluye tildes
+{
+ "oculto_ignorado": [
+  "|"
+ ]
+}
+#89
+258.12 s
+resultado
+ clic en ') Elegir paciente |' -> pantalla 'Coincidencia exacta, incluye tildes'

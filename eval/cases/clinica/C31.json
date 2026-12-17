@@ -1,0 +1,9 @@
+{
+ "id": "C31",
+ "nivel": "regular",
+ "instruccion": "¿Cuántas citas atendió en septiembre la Dra. Salas, la pediatra?",
+ "estado_esperado": "terminada",
+ "diff_esperado": [],
+ "lista_blanca": [],
+ "respuesta_esperada": "28"
+}

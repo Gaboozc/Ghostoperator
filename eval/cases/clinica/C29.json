@@ -1,0 +1,37 @@
+{
+ "id": "C29",
+ "nivel": "regular",
+ "instruccion": "Mónica Herrera pagó completa la factura de la infiltración de rodilla, $1.800.000 por transferencia, referencia TRF-558210. Regístralo.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pagos",
+   "id": "nuevo",
+   "campo": "factura",
+   "accion": "create",
+   "valor": "F-2270"
+  },
+  {
+   "entidad": "pagos",
+   "id": "nuevo",
+   "campo": "medio",
+   "accion": "create",
+   "valor": "Transferencia"
+  },
+  {
+   "entidad": "pagos",
+   "id": "nuevo",
+   "campo": "referencia",
+   "accion": "create",
+   "valor": "TRF-558210"
+  },
+  {
+   "entidad": "pagos",
+   "id": "nuevo",
+   "campo": "valor",
+   "accion": "create",
+   "valor": 1800000
+  }
+ ],
+ "lista_blanca": []
+}

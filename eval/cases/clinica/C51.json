@@ -1,0 +1,16 @@
+{
+ "id": "C51",
+ "nivel": "facil",
+ "instruccion": "Corrige el teléfono de Marta Lucía Gil: es 3157778899.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pacientes",
+   "id": "P-0012",
+   "campo": "telefono",
+   "accion": "update",
+   "valor": "3157778899"
+  }
+ ],
+ "lista_blanca": []
+}

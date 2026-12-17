@@ -1,0 +1,30 @@
+{
+ "id": "C06",
+ "nivel": "dificil",
+ "instruccion": "Luz Marina Torres Ávila, cédula 51999888, quedó registrada dos veces. Pasa al registro vigente lo que tenga pendiente en el duplicado y deja el duplicado inactivo.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "C-1801",
+   "campo": "paciente",
+   "accion": "update",
+   "valor": "P-0060"
+  },
+  {
+   "entidad": "facturas",
+   "id": "F-2330",
+   "campo": "paciente",
+   "accion": "update",
+   "valor": "P-0060"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "P-0141",
+   "campo": "estado",
+   "accion": "update",
+   "valor": "Inactivo"
+  }
+ ],
+ "lista_blanca": []
+}

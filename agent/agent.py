@@ -31,6 +31,7 @@ COMMIT_EXPORT = re.compile(r"\b(exportar|descargar|generar reporte)\b")
 COMMIT_DELETE = re.compile(r"\b(eliminar|borrar|anular)\b")
 COMMIT_REVERT = re.compile(r"\b(revertir|deshacer)\b")
 NEXT_PAGE = ("siguiente", "next", ">", "›", "»")
+NO_ROWS = re.compile(r"\b(sin resultados|no hay resultados|no se encontraron|ningun resultado|0 resultados|no hay registros)\b")
 FORM_ERROR = re.compile(r"\b(invalido|invalida|error|obligatorio|obligatoria|requerido|requerida|no se pudo|"
                         r"revise el formulario|ya existe|duplicado)\b")
 CONFIRMED = re.compile(r"\b(cambios aplicados|aplicado|aplicados|guardado|guardados|actualizado|actualizados|creado|"
@@ -263,6 +264,8 @@ class Session:
         while pages < 25 and self.time_left() > 15:
             s = self.state
             if not s.table:
+                # "Sin resultados" es una lectura completa con cero filas, no una tabla que no se pudo leer
+                completa = completa or (pages == 0 and bool(NO_ROWS.search(norm(s.text_blob()))))
                 break
             rows = await asyncio.to_thread(read_table_rows, s.img, s.table)
             key = json.dumps(rows[:3], ensure_ascii=False)
@@ -377,7 +380,8 @@ class Session:
             if a == "clic":
                 e = self.el(act.get("id"))
                 if not e and act.get("texto"):  # respaldo: clic por el texto visible del elemento
-                    e = s.find(str(act["texto"]), exact=True) or s.find(str(act["texto"]))
+                    # un código (C-1030) también está escrito en la caja del filtro: primero el enlace que abre el registro
+                    e = s.find(str(act["texto"]), role="enlace", exact=True) or s.find(str(act["texto"]), exact=True) or s.find(str(act["texto"]))
                 if not e:
                     return (f"id {act.get('id')} inexistente en la pantalla actual (ids válidos: 1..{len(s.elements)}); "
                             "usa un id de la lista de elementos")

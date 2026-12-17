@@ -1,0 +1,16 @@
+{
+ "id": "C14",
+ "nivel": "facil",
+ "instruccion": "El correo de Yolanda Becerra Cuadros está mal. El correcto es yolanda.becerra@correo.co",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pacientes",
+   "id": "P-0014",
+   "campo": "correo",
+   "accion": "update",
+   "valor": "yolanda.becerra@correo.co"
+  }
+ ],
+ "lista_blanca": []
+}

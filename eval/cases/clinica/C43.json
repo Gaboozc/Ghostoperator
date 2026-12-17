@@ -1,0 +1,51 @@
+{
+ "id": "C43",
+ "nivel": "facil",
+ "instruccion": "Registra a la paciente Ana Ruiz Pardo, cédula 52111222, teléfono 3105550000, EPS Sanitas.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "tipo_documento",
+   "accion": "create",
+   "valor": "Cédula de ciudadanía"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "documento",
+   "accion": "create",
+   "valor": "52111222"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "nombres",
+   "accion": "create",
+   "valor": "Ana"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "apellidos",
+   "accion": "create",
+   "valor": "Ruiz Pardo"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "telefono",
+   "accion": "create",
+   "valor": "3105550000"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "eps",
+   "accion": "create",
+   "valor": "Sanitas"
+  }
+ ],
+ "lista_blanca": []
+}

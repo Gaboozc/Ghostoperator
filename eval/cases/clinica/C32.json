@@ -1,0 +1,16 @@
+{
+ "id": "C32",
+ "nivel": "regular",
+ "instruccion": "En recepción digitaron mal la cédula de Pedro Nel Cifuentes Ayala. La correcta es 19.222.336, corrígela.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pacientes",
+   "id": "P-0030",
+   "campo": "documento",
+   "accion": "update",
+   "valor": "19222336"
+  }
+ ],
+ "lista_blanca": []
+}

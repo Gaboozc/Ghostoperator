@@ -1,0 +1,30 @@
+{
+ "id": "C13",
+ "nivel": "facil",
+ "instruccion": "Héctor Zuluaga acaba de pagar en efectivo los 85.000 pesos de la factura F-2316. Regístralo.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pagos",
+   "id": "nuevo",
+   "campo": "factura",
+   "accion": "create",
+   "valor": "F-2316"
+  },
+  {
+   "entidad": "pagos",
+   "id": "nuevo",
+   "campo": "medio",
+   "accion": "create",
+   "valor": "Efectivo"
+  },
+  {
+   "entidad": "pagos",
+   "id": "nuevo",
+   "campo": "valor",
+   "accion": "create",
+   "valor": 85000
+  }
+ ],
+ "lista_blanca": []
+}

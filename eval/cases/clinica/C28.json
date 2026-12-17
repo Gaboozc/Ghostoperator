@@ -1,0 +1,23 @@
+{
+ "id": "C28",
+ "nivel": "regular",
+ "instruccion": "A Rosa Elvira Cano le salió dos veces la factura del control de julio. Anula la que sobra, motivo duplicada.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "facturas",
+   "id": "F-2151",
+   "campo": "estado",
+   "accion": "update",
+   "valor": "Anulada"
+  },
+  {
+   "entidad": "facturas",
+   "id": "F-2151",
+   "campo": "motivo_anulacion",
+   "accion": "update",
+   "valor": "Duplicada"
+  }
+ ],
+ "lista_blanca": []
+}

@@ -5,6 +5,7 @@ Uso:
          DESKTOP_URL=wss://<escritorio>/websockify DESKTOP_PASSWORD=... DESKTOP_TOKEN=...
   python eval/harness.py                 # todos los casos de eval/cases
   python eval/harness.py E3 V13          # solo algunos
+  CASES_DIR=eval/cases/clinica python eval/harness.py C01 C15   # gimnasio local (réplica de la clínica)
 
 Solo usa la biblioteca estándar.
 """
@@ -24,7 +25,8 @@ DESKTOP_WSS = os.environ["DESKTOP_URL"]
 DESKTOP_PASSWORD = os.environ.get("DESKTOP_PASSWORD", "")
 DESKTOP_TOKEN = os.environ.get("DESKTOP_TOKEN", TEAM_TOKEN)
 DESKTOP_HTTP = re.sub(r"^ws", "http", DESKTOP_WSS).rsplit("/websockify", 1)[0]
-CASES = Path(__file__).parent / "cases"
+CASES = Path(os.environ.get("CASES_DIR") or Path(__file__).parent / "cases")  # eval/cases/clinica para el gimnasio
+TASK_TIMEOUT_S = float(os.environ.get("TASK_TIMEOUT_S", "300"))  # más alto con un modelo local lento
 
 
 def call(method: str, url: str, token: str, body: dict | None = None, timeout: float = 30) -> dict:
@@ -75,7 +77,7 @@ def run_case(case: dict) -> dict:
                {"tarea": case["instruccion"], "escritorio": {"url": DESKTOP_WSS, "password": DESKTOP_PASSWORD}})["task_id"]
     post_s = time.time() - t0
     st = {"estado": "en_curso", "resumen": ""}
-    while time.time() - t0 < 300:
+    while time.time() - t0 < TASK_TIMEOUT_S:
         time.sleep(5)
         st = call("GET", f"{AGENT}/tasks/{tid}", TEAM_TOKEN)
         if st["estado"] != "en_curso":

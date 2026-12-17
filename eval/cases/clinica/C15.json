@@ -1,0 +1,16 @@
+{
+ "id": "C15",
+ "nivel": "facil",
+ "instruccion": "La cita C-1030 se pidió por la página web. Corrige el canal.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "C-1030",
+   "campo": "canal",
+   "accion": "update",
+   "valor": "Página web"
+  }
+ ],
+ "lista_blanca": []
+}

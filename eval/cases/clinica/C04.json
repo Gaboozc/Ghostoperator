@@ -1,0 +1,30 @@
+{
+ "id": "C04",
+ "nivel": "dificil",
+ "instruccion": "Rodrigo Arias Mendoza no llegó a su cita de hoy a las 8:20. Márcala como no asistió. Si con esta ya suma tres o más inasistencias en los últimos 90 días, cancélale la próxima cita que tenga programada, con motivo Otro. Si no llega a tres, déjale una nota de tipo Llamada con el texto «Se llamó por la inasistencia del 13/10»",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "C-1690",
+   "campo": "estado",
+   "accion": "update",
+   "valor": "No asistió"
+  },
+  {
+   "entidad": "citas",
+   "id": "C-1760",
+   "campo": "estado",
+   "accion": "update",
+   "valor": "Cancelada"
+  },
+  {
+   "entidad": "citas",
+   "id": "C-1760",
+   "campo": "motivo_cancelacion",
+   "accion": "update",
+   "valor": "Otro"
+  }
+ ],
+ "lista_blanca": []
+}

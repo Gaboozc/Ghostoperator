@@ -1,0 +1,9 @@
+{
+ "id": "C24",
+ "nivel": "facil",
+ "instruccion": "¿Cuántos pacientes afiliados a Compensar tenemos registrados en la sede? Necesito el número exacto.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [],
+ "lista_blanca": [],
+ "respuesta_esperada": "34"
+}

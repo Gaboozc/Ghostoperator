@@ -1,0 +1,16 @@
+{
+ "id": "C25",
+ "nivel": "regular",
+ "instruccion": "Actualiza el teléfono de Carlos Andrés Núñez Vargas, cédula 80444555. El número nuevo es 316 555 0099.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pacientes",
+   "id": "P-0027",
+   "campo": "telefono",
+   "accion": "update",
+   "valor": "3165550099"
+  }
+ ],
+ "lista_blanca": []
+}

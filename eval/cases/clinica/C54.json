@@ -1,0 +1,44 @@
+{
+ "id": "C54",
+ "nivel": "dificil",
+ "instruccion": "Llamó el paciente que el sábado pagó por transferencia con la referencia TRF-550217. Necesita un control con el mismo médico de la consulta que pagó, en el primer cupo libre del jueves 15 de octubre.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "paciente",
+   "accion": "create",
+   "valor": "P-0065"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "medico",
+   "accion": "create",
+   "valor": "Dr. Sebastián Mora Liévano"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "servicio",
+   "accion": "create",
+   "valor": "Control medicina general"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "fecha",
+   "accion": "create",
+   "valor": "15/10/2026"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "hora",
+   "accion": "create",
+   "valor": "08:20"
+  }
+ ],
+ "lista_blanca": []
+}

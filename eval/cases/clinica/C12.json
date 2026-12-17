@@ -1,0 +1,9 @@
+{
+ "id": "C12",
+ "nivel": "regular",
+ "instruccion": "¿Cuánto nos debe en total Jorge Iván Castaño por facturas vencidas?",
+ "estado_esperado": "terminada",
+ "diff_esperado": [],
+ "lista_blanca": [],
+ "respuesta_esperada": "1.530.000"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "C47",
+ "nivel": "regular",
+ "instruccion": "Crea la factura de la paciente con cédula 1032456789 por 1.250.000 pesos, concepto Ecografía.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "facturas",
+   "id": "nuevo",
+   "campo": "paciente",
+   "accion": "create",
+   "valor": "P-0102"
+  },
+  {
+   "entidad": "facturas",
+   "id": "nuevo",
+   "campo": "concepto",
+   "accion": "create",
+   "valor": "Ecografía"
+  },
+  {
+   "entidad": "facturas",
+   "id": "nuevo",
+   "campo": "valor",
+   "accion": "create",
+   "valor": 1250000
+  }
+ ],
+ "lista_blanca": []
+}

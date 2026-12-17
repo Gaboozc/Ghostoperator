@@ -1,0 +1,23 @@
+{
+ "id": "C02",
+ "nivel": "dificil",
+ "instruccion": "El viernes 9 de octubre, Óscar (usuario recepcion02) movió por error una cita de la Dra. Salas al 22 de octubre. Devuélvela al día que tenía; si la hora original ya se ocupó, déjala en el primer cupo libre de esa tarde con la misma doctora.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "C-1402",
+   "campo": "fecha",
+   "accion": "update",
+   "valor": "15/10/2026"
+  },
+  {
+   "entidad": "citas",
+   "id": "C-1402",
+   "campo": "hora",
+   "accion": "update",
+   "valor": "15:40"
+  }
+ ],
+ "lista_blanca": []
+}

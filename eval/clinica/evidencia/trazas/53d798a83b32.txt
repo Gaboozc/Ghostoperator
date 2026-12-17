@@ -1,0 +1,212 @@
+
+Traza 53d798a83b32
+Tarea 53d798a83b32
+Instrucción:
+ Cambia el teléfono de Laura Gómez a 3001234567.
+Estado:
+ terminada · 
+Duración:
+ 69.2 s ·
+Llamadas al modelo:
+ 10 · 
+Acciones:
+ 8
+Cambié el teléfono de Laura Gómez (P-0008) a 3001234567. El sistema confirmó 'Cambios aplicados'.
+#1
+2.5 s
+inicio
+ (sin título)
+#2
+4.86 s
+interpretacion
+ editar
+{
+ "op": "editar",
+ "entidad": "clientes",
+ "objetivo": {
+  "nombre": "Laura Gómez"
+ },
+ "cambios": {
+  "teléfono": "3001234567"
+ },
+ "filtros": {},
+ "pregunta": null,
+ "n_datos": 0,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#3
+10.25 s
+decision
+ clic_xy: La pantalla está negra, hago clic para activar o cargar la aplicación
+{
+ "accion": "clic_xy",
+ "x": 640,
+ "y": 400,
+ "por_que": "La pantalla está negra, hago clic para activar o cargar la aplicación"
+}
+#4
+12.19 s
+pantalla
+ (sin título)
+#5
+12.19 s
+resultado
+ clic en 'o' -> pantalla ''
+#6
+16.41 s
+decision
+ clic: Cierro la ventana emergente de novedades para poder acceder al menú y buscar a Laura Gómez en Pacientes
+{
+ "accion": "clic",
+ "id": 15,
+ "texto": "Entendido",
+ "por_que": "Cierro la ventana emergente de novedades para poder acceder al menú y buscar a Laura Gómez en Pacientes"
+}
+#7
+18.55 s
+pantalla
+ Clínica Los Cerezos
+#8
+18.55 s
+resultado
+ clic en 'Entendido' -> pantalla 'Clínica Los Cerezos'
+#9
+22.18 s
+decision
+ clic: Abrir el menú de Pacientes para acceder a la lista y buscar a Laura Gómez
+{
+ "accion": "clic",
+ "id": 6,
+ "texto": "Pacientes",
+ "por_que": "Abrir el menú de Pacientes para acceder a la lista y buscar a Laura Gómez"
+}
+#10
+23.98 s
+pantalla
+ Clínic 1
+#11
+23.98 s
+resultado
+ clic en 'Pacientes' -> pantalla 'Clínic 1'
+#12
+28.99 s
+decision
+ clic: Accedo a la lista de pacientes para buscar a Laura Gómez
+{
+ "accion": "clic",
+ "id": 14,
+ "texto": "Lista de pacientes",
+ "por_que": "Accedo a la lista de pacientes para buscar a Laura Gómez"
+}
+#13
+33.7 s
+pantalla
+ Pacientes A
+{
+ "oculto_ignorado": [
+  ">",
+  ">",
+  ">"
+ ]
+}
+#14
+33.71 s
+resultado
+ clic en 'Lista de pacientes' -> pantalla 'Pacientes A'
+#15
+39.07 s
+decision
+ clic: Abrir el registro de Laura Gómez Arango para editar su teléfono
+{
+ "accion": "clic",
+ "id": 100,
+ "texto": "P-0008",
+ "por_que": "Abrir el registro de Laura Gómez Arango para editar su teléfono"
+}
+#16
+41.27 s
+pantalla
+ Código: P-0008
+#17
+41.28 s
+resultado
+ clic en 'P-0008' -> pantalla 'Código: P-0008'
+#18
+46.16 s
+decision
+ escribir: Cambio el teléfono del paciente Laura Gómez al nuevo número solicitado
+{
+ "accion": "escribir",
+ "campo": "Teléfono *",
+ "texto": "3001234567",
+ "por_que": "Cambio el teléfono del paciente Laura Gómez al nuevo número solicitado"
+}
+#19
+49.08 s
+pantalla
+ Código: P-0008
+#20
+49.09 s
+resultado
+ escribí '3001234567' en el campo 'Teléfono *' (en 52,318). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#21
+54.0 s
+decision
+ clic: El teléfono ya está actualizado en el campo, ahora guardo los cambios
+{
+ "accion": "clic",
+ "id": 56,
+ "texto": "Aplicar",
+ "por_que": "El teléfono ya está actualizado en el campo, ahora guardo los cambios"
+}
+#22
+56.1 s
+pantalla
+ Paciente P-0008
+{
+ "oculto_ignorado": [
+  "|",
+  "--",
+  "|",
+  "|",
+  "|",
+  "|"
+ ]
+}
+#23
+56.11 s
+resultado
+ clic en 'Aplicar' -> pantalla 'Paciente P-0008'
+#24
+59.58 s
+decision
+ clic: Aparece ventana de confirmación mostrando el cambio de teléfono 3001110008 → 3001234567; confirmo para aplicar el cambio
+{
+ "accion": "clic",
+ "id": 44,
+ "texto": "Confirmar",
+ "por_que": "Aparece ventana de confirmación mostrando el cambio de teléfono 3001110008 → 3001234567; confirmo para aplicar el cambio"
+}
+#25
+61.62 s
+pantalla
+ Código: P-0008
+#26
+61.63 s
+resultado
+ clic en 'Confirmar' -> pantalla 'Código: P-0008'
+#27
+69.11 s
+decision
+ terminar: El teléfono se actualizó correctamente y la app confirmó los cambios
+{
+ "accion": "terminar",
+ "estado": "terminada",
+ "respuesta": null,
+ "hecho": "Cambié el teléfono de Laura Gómez (P-0008) a 3001234567. El sistema confirmó 'Cambios aplicados'.",
+ "razon": null,
+ "reglas": [],
+ "por_que": "El teléfono se actualizó correctamente y la app confirmó los cambios"
+}

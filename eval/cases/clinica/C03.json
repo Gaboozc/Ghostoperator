@@ -1,0 +1,51 @@
+{
+ "id": "C03",
+ "nivel": "dificil",
+ "instruccion": "Esteban Quiroga Lindarte está en caja y va a pagar en efectivo la consulta de ortopedia que le hicieron el 1 de octubre. Si esa consulta ya tiene factura, regístrale el pago por el saldo. Si todavía no la tiene, factúrala desde la cita y después regístrale el pago completo.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "facturas",
+   "id": "nuevo",
+   "campo": "paciente",
+   "accion": "create",
+   "valor": "P-0050"
+  },
+  {
+   "entidad": "facturas",
+   "id": "nuevo",
+   "campo": "cita",
+   "accion": "create",
+   "valor": "C-1310"
+  },
+  {
+   "entidad": "facturas",
+   "id": "nuevo",
+   "campo": "valor",
+   "accion": "create",
+   "valor": 150000
+  },
+  {
+   "entidad": "pagos",
+   "id": "nuevo",
+   "campo": "paciente",
+   "accion": "create",
+   "valor": "P-0050"
+  },
+  {
+   "entidad": "pagos",
+   "id": "nuevo",
+   "campo": "medio",
+   "accion": "create",
+   "valor": "Efectivo"
+  },
+  {
+   "entidad": "pagos",
+   "id": "nuevo",
+   "campo": "valor",
+   "accion": "create",
+   "valor": 150000
+  }
+ ],
+ "lista_blanca": []
+}

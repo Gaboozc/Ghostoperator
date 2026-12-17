@@ -1,0 +1,9 @@
+{
+ "id": "C23",
+ "nivel": "facil",
+ "instruccion": "¿Con qué usuario se conecta la integración del laboratorio y qué endpoint de resultados tiene configurado?",
+ "estado_esperado": "terminada",
+ "diff_esperado": [],
+ "lista_blanca": [],
+ "respuesta_esperada": "lab-sync; (sin configurar)"
+}

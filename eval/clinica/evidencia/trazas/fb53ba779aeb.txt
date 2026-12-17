@@ -1,0 +1,198 @@
+
+Traza fb53ba779aeb
+Tarea fb53ba779aeb
+Instrucción:
+ Registra a la paciente Ana Ruiz Pardo, cédula 52111222, teléfono 3105550000, EPS Sanitas.
+Estado:
+ terminada · 
+Duración:
+ 71.7 s ·
+Llamadas al modelo:
+ 9 · 
+Acciones:
+ 9
+Registré a la paciente Ana Ruiz Pardo con cédula 52111222, teléfono 3105550000 y EPS Sanitas. El mensaje 'Cambios aplicados' confirma que el registro se guardó exitosamente.
+#1
+2.74 s
+inicio
+ (sin título)
+#2
+4.19 s
+modal
+ (sin título)
+#3
+4.19 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#4
+6.15 s
+modal
+ Clínica Los Cerezos
+#5
+6.15 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#6
+9.03 s
+interpretacion
+ crear
+{
+ "op": "crear",
+ "entidad": "pacientes",
+ "objetivo": {},
+ "cambios": {
+  "nombre": "Ana Ruiz Pardo",
+  "cedula": "52111222",
+  "telefono": "3105550000",
+  "eps": "Sanitas"
+ },
+ "filtros": {},
+ "pregunta": null,
+ "n_datos": 0,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#7
+15.1 s
+decision
+ clic: Debo registrar a la paciente Ana Ruiz Pardo. Veo el botón 'Crear paciente' en la portada, que es el acceso directo para crear un nuevo registro de paciente.
+{
+ "accion": "clic",
+ "id": 15,
+ "texto": "Crear paciente",
+ "por_que": "Debo registrar a la paciente Ana Ruiz Pardo. Veo el botón 'Crear paciente' en la portada, que es el acceso directo para crear un nuevo registro de paciente."
+}
+#8
+17.17 s
+pantalla
+ -- uevo paciente
+#9
+17.17 s
+resultado
+ clic en 'Crear paciente' -> pantalla '-- uevo paciente'
+#10
+21.64 s
+decision
+ escribir: Completo el número de cédula de la paciente Ana Ruiz Pardo
+{
+ "accion": "escribir",
+ "campo": "Número de documento *",
+ "texto": "52111222",
+ "por_que": "Completo el número de cédula de la paciente Ana Ruiz Pardo"
+}
+#11
+24.37 s
+pantalla
+ -- uevo paciente
+#12
+24.37 s
+resultado
+ escribí '52111222' en el campo 'Número de documento *' (en 502,134). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#13
+29.23 s
+decision
+ escribir: Escribo el nombre 'Ana' en el campo Nombres obligatorio
+{
+ "accion": "escribir",
+ "campo": "Nombres *",
+ "texto": "Ana",
+ "por_que": "Escribo el nombre 'Ana' en el campo Nombres obligatorio"
+}
+#14
+31.58 s
+pantalla
+ -- uevo paciente
+#15
+31.58 s
+resultado
+ escribí 'Ana' en el campo 'Nombres +' (en 53,180). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#16
+36.74 s
+decision
+ escribir: Completo el apellido de la paciente en el campo obligatorio Apellidos
+{
+ "accion": "escribir",
+ "campo": "Apellidos *",
+ "texto": "Ruiz Pardo",
+ "por_que": "Completo el apellido de la paciente en el campo obligatorio Apellidos"
+}
+#17
+39.45 s
+pantalla
+ -- uevo paciente
+#18
+39.45 s
+resultado
+ escribí 'Ruiz Pardo' en el campo 'Apellidos *' (en 501,180). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#19
+44.5 s
+decision
+ escribir: Completo el campo de teléfono obligatorio con el valor proporcionado en la tarea
+{
+ "accion": "escribir",
+ "campo": "Teléfono *",
+ "texto": "3105550000",
+ "por_que": "Completo el campo de teléfono obligatorio con el valor proporcionado en la tarea"
+}
+#20
+47.37 s
+pantalla
+ -- uevo paciente
+#21
+47.37 s
+resultado
+ escribí '3105550000' en el campo 'Teléfono *' (en 52,270). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#22
+52.5 s
+decision
+ seleccionar: Selecciono la EPS Sanitas en el campo EPS * como indica la tarea
+{
+ "accion": "seleccionar",
+ "id": 52,
+ "opcion": "Sanitas",
+ "por_que": "Selecciono la EPS Sanitas en el campo EPS * como indica la tarea"
+}
+#23
+54.42 s
+lista
+ -- uevo paciente
+#24
+56.45 s
+pantalla
+ -- uevo paciente
+#25
+56.45 s
+resultado
+ seleccioné 'Sanitas' (no confirmo que el control muestre la opción; revisa la captura)
+#26
+61.38 s
+decision
+ clic: Todos los campos obligatorios están completos, procedo a guardar el nuevo paciente
+{
+ "accion": "clic",
+ "id": 48,
+ "texto": "Aplicar",
+ "por_que": "Todos los campos obligatorios están completos, procedo a guardar el nuevo paciente"
+}
+#27
+63.55 s
+pantalla
+ Tipo de documento >
+#28
+63.55 s
+resultado
+ clic en 'Aplicar' -> pantalla 'Tipo de documento >'
+#29
+71.62 s
+decision
+ terminar: El mensaje 'Cambios aplicados' confirma que el paciente fue registrado exitosamente con todos los datos requeridos
+{
+ "accion": "terminar",
+ "estado": "terminada",
+ "respuesta": null,
+ "hecho": "Registré a la paciente Ana Ruiz Pardo con cédula 52111222, teléfono 3105550000 y EPS Sanitas. El mensaje 'Cambios aplicados' confirma que el registro se guardó exitosamente.",
+ "razon": null,
+ "reglas": [],
+ "por_que": "El mensaje 'Cambios aplicados' confirma que el paciente fue registrado exitosamente con todos los datos requeridos"
+}

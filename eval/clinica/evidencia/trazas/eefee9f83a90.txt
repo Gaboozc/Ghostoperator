@@ -1,0 +1,87 @@
+
+Traza eefee9f83a90
+Tarea eefee9f83a90
+Instrucción:
+ ¿Cuánto le queda por pagar a Paola Londoño en la factura F-2315?
+Estado:
+ terminada · 
+Duración:
+ 23.5 s ·
+Llamadas al modelo:
+ 3 · 
+Acciones:
+ 3
+respuesta: 100.000
+Consulté la factura F-2315 de Paola Londoño en la pantalla de Facturas y leí el saldo pendiente
+#1
+2.78 s
+inicio
+ (sin título)
+#2
+4.26 s
+modal
+ (sin título)
+#3
+4.27 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#4
+6.12 s
+modal
+ Clínica Los Cerezos
+#5
+6.12 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#6
+9.3 s
+interpretacion
+ consultar
+{
+ "op": "consultar",
+ "entidad": "facturas",
+ "objetivo": {
+  "numero_factura": "F-2315",
+  "cliente": "Paola Londoño"
+ },
+ "cambios": {},
+ "filtros": {},
+ "pregunta": "¿Cuánto le queda por pagar a Paola Londoño en la factura F-2315?",
+ "n_datos": 1,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#7
+13.47 s
+decision
+ clic: Acceder a la pantalla de facturas para buscar la factura F-2315 de Paola Londoño
+{
+ "accion": "clic",
+ "id": 19,
+ "texto": "Facturas",
+ "por_que": "Acceder a la pantalla de facturas para buscar la factura F-2315 de Paola Londoño"
+}
+#8
+17.21 s
+pantalla
+ Facturas
+#9
+17.21 s
+resultado
+ clic en 'Facturas' -> pantalla 'Facturas'
+#10
+23.41 s
+decision
+ terminar: La factura F-2315 está visible en la tabla con el saldo pendiente de 100.000
+{
+ "accion": "terminar",
+ "estado": "terminada",
+ "respuesta": [
+  "100.000"
+ ],
+ "hecho": "Consulté la factura F-2315 de Paola Londoño en la pantalla de Facturas y leí el saldo pendiente",
+ "razon": null,
+ "reglas": [],
+ "por_que": "La factura F-2315 está visible en la tabla con el saldo pendiente de 100.000"
+}

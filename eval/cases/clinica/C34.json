@@ -1,0 +1,30 @@
+{
+ "id": "C34",
+ "nivel": "facil",
+ "instruccion": "Deja una nota de tipo Llamada en la ficha de Inés Valderrama Ochoa con el texto \"Llamó para avisar que cambió de dirección; enviará los datos por correo.\"",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "notas",
+   "id": "nuevo",
+   "campo": "paciente",
+   "accion": "create",
+   "valor": "P-0135"
+  },
+  {
+   "entidad": "notas",
+   "id": "nuevo",
+   "campo": "tipo",
+   "accion": "create",
+   "valor": "Llamada"
+  },
+  {
+   "entidad": "notas",
+   "id": "nuevo",
+   "campo": "texto",
+   "accion": "create",
+   "valor": "Llamó para avisar que cambió de dirección; enviará los datos por correo."
+  }
+ ],
+ "lista_blanca": []
+}

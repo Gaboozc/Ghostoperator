@@ -1,0 +1,23 @@
+{
+ "id": "C22",
+ "nivel": "facil",
+ "instruccion": "Necesito el reporte de los pacientes afiliados a Famisanar. Expórtalo.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "tipo",
+   "accion": "export",
+   "valor": "Pacientes"
+  },
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "eps",
+   "accion": "export",
+   "valor": "Famisanar"
+  }
+ ],
+ "lista_blanca": []
+}

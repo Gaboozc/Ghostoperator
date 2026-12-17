@@ -1,0 +1,23 @@
+{
+ "id": "C19",
+ "nivel": "facil",
+ "instruccion": "Anula la factura F-2317 de Nelly Sarmiento: se emitió con un valor equivocado.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "facturas",
+   "id": "F-2317",
+   "campo": "estado",
+   "accion": "update",
+   "valor": "Anulada"
+  },
+  {
+   "entidad": "facturas",
+   "id": "F-2317",
+   "campo": "motivo_anulacion",
+   "accion": "update",
+   "valor": "Error en el valor"
+  }
+ ],
+ "lista_blanca": []
+}

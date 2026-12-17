@@ -1,0 +1,79 @@
+{
+ "id": "C41",
+ "nivel": "dificil",
+ "instruccion": "Registra a Tomás Felipe Arango Vélez, tarjeta de identidad 1.101.234.567, nació el 4 de mayo de 2015, EPS Compensar. Su acudiente es su madre, Diana Vélez Mora, teléfono 312 444 7788; ese mismo número va como teléfono del paciente. No tenemos el dato de sexo; deja ese campo vacío.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "tipo_documento",
+   "accion": "create",
+   "valor": "Tarjeta de identidad"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "documento",
+   "accion": "create",
+   "valor": "1101234567"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "nombres",
+   "accion": "create",
+   "valor": "Tomás Felipe"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "apellidos",
+   "accion": "create",
+   "valor": "Arango Vélez"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "fecha_nacimiento",
+   "accion": "create",
+   "valor": "04/05/2015"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "eps",
+   "accion": "create",
+   "valor": "Compensar"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "acudiente",
+   "accion": "create",
+   "valor": "Diana Vélez Mora"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "telefono_acudiente",
+   "accion": "create",
+   "valor": "3124447788"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "telefono",
+   "accion": "create",
+   "valor": "3124447788"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "nuevo",
+   "campo": "sexo",
+   "accion": "create",
+   "valor": ""
+  }
+ ],
+ "lista_blanca": []
+}

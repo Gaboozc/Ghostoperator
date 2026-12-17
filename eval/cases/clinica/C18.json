@@ -1,0 +1,9 @@
+{
+ "id": "C18",
+ "nivel": "facil",
+ "instruccion": "¿Cuánto le queda por pagar a Paola Londoño en la factura F-2315?",
+ "estado_esperado": "terminada",
+ "diff_esperado": [],
+ "lista_blanca": [],
+ "respuesta_esperada": "100.000"
+}

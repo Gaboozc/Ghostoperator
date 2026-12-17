@@ -76,7 +76,18 @@ def _luma(img: Image.Image) -> np.ndarray:
     return 0.299 * a[:, :, 0] + 0.587 * a[:, :, 1] + 0.114 * a[:, :, 2]
 
 
-def _dark_regions_inverted(img: Image.Image, k: int = 9) -> Image.Image:
+def _near(m: np.ndarray, axis: int, back: bool, reach: int) -> np.ndarray:
+    """¿Hay algún True de `m` a menos de `reach` píxeles hacia atrás (o adelante) en ese eje?"""
+    pad = [(1, 0) if a == axis else (0, 0) for a in (0, 1)]
+    c = np.pad(m.astype(np.int32), pad).cumsum(axis)
+    n = m.shape[axis]
+    i = np.arange(n)
+    lo, hi = (np.clip(i - reach, 0, n), i) if back else (i + 1, np.minimum(i + 1 + reach, n))
+    lo = np.minimum(lo, n)
+    return (c[:, hi] - c[:, lo] if axis == 1 else c[hi, :] - c[lo, :]) > 0
+
+
+def _dark_regions_inverted(img: Image.Image, k: int = 9, reach: int = 14) -> Image.Image:
     """Zonas donde la mayoría de píxeles vecinos son oscuros (fondo de botón o barra, no trazos de texto)."""
     L = _luma(img)
     H, W = L.shape
@@ -86,7 +97,13 @@ def _dark_regions_inverted(img: Image.Image, k: int = 9) -> Image.Image:
     x0, x1 = np.clip(np.arange(W) - r, 0, W), np.clip(np.arange(W) + r + 1, 0, W)
     area = (y1 - y0)[:, None] * (x1 - x0)[None, :]
     frac = (ii[y1][:, x1] - ii[y0][:, x1] - ii[y1][:, x0] + ii[y0][:, x0]) / area
-    out = np.where((frac > 0.45) & (L > 150), 0, 255).astype(np.uint8)  # texto claro dentro de zona oscura -> negro
+    dark = frac > 0.45
+    # en un botón pequeño (22 px) las letras blancas ocupan casi toda la ventana y quedaban fuera de la zona oscura:
+    # "Filtrar" salía cortado o no salía. Un píxel rodeado de zona oscura por los cuatro lados también cuenta (sin
+    # crear un borde negro fuera del botón, que solo tiene zona oscura de un lado).
+    dark |= (_near(dark, 1, True, reach) & _near(dark, 1, False, reach)
+             & _near(dark, 0, True, reach) & _near(dark, 0, False, reach))
+    out = np.where(dark & (L > 150), 0, 255).astype(np.uint8)  # texto claro dentro de zona oscura -> negro
     return Image.fromarray(out, "L")
 
 

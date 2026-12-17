@@ -1,0 +1,9 @@
+{
+ "id": "C45",
+ "nivel": "facil",
+ "instruccion": "¿Cuántas citas tiene la Dra. Ríos el 14 de octubre?",
+ "estado_esperado": "terminada",
+ "diff_esperado": [],
+ "lista_blanca": [],
+ "respuesta_esperada": "8"
+}

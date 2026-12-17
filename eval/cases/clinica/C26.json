@@ -1,0 +1,44 @@
+{
+ "id": "C26",
+ "nivel": "regular",
+ "instruccion": "Bloquea el consultorio 305 del 3 al 6 de noviembre: viene el técnico del aire acondicionado. Motivo mantenimiento.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "bloqueos",
+   "id": "nuevo",
+   "campo": "tipo_recurso",
+   "accion": "create",
+   "valor": "Consultorio"
+  },
+  {
+   "entidad": "bloqueos",
+   "id": "nuevo",
+   "campo": "recurso",
+   "accion": "create",
+   "valor": "305"
+  },
+  {
+   "entidad": "bloqueos",
+   "id": "nuevo",
+   "campo": "desde",
+   "accion": "create",
+   "valor": "03/11/2026"
+  },
+  {
+   "entidad": "bloqueos",
+   "id": "nuevo",
+   "campo": "hasta",
+   "accion": "create",
+   "valor": "06/11/2026"
+  },
+  {
+   "entidad": "bloqueos",
+   "id": "nuevo",
+   "campo": "motivo",
+   "accion": "create",
+   "valor": "Mantenimiento"
+  }
+ ],
+ "lista_blanca": []
+}

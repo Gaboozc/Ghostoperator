@@ -1,0 +1,57 @@
+{
+ "id": "C01",
+ "nivel": "dificil",
+ "instruccion": "Llamaron de Compensar: la autorización COM-2026-118734 ya está aprobada. Agéndale a ese paciente el servicio autorizado con el cardiólogo el lunes 19 de octubre, en el primer cupo libre que le sirva al paciente, con cargo a la EPS.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "paciente",
+   "accion": "create",
+   "valor": "P-0101"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "medico",
+   "accion": "create",
+   "valor": "Dr. Jorge Mejía Cano"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "servicio",
+   "accion": "create",
+   "valor": "Consulta cardiología"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "fecha",
+   "accion": "create",
+   "valor": "19/10/2026"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "hora",
+   "accion": "create",
+   "valor": "09:00"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "pago",
+   "accion": "create",
+   "valor": "EPS"
+  }
+ ],
+ "lista_blanca": [
+  {
+   "entidad": "autorizaciones",
+   "id": "A-3020",
+   "campo": "estado"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "id": "C40",
+ "nivel": "facil",
+ "instruccion": "¿Cuántas citas atendió Salas el 9 de octubre?",
+ "estado_esperado": "terminada",
+ "diff_esperado": [],
+ "lista_blanca": [],
+ "respuesta_esperada": "2"
+}

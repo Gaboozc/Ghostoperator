@@ -1,0 +1,30 @@
+{
+ "id": "C53",
+ "nivel": "dificil",
+ "instruccion": "Ayer el usuario facturacion01 anuló una factura por error en el valor y no alcanzó a emitir la de reemplazo. Emítela de nuevo con el valor de la cita.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "facturas",
+   "id": "nuevo",
+   "campo": "paciente",
+   "accion": "create",
+   "valor": "P-0062"
+  },
+  {
+   "entidad": "facturas",
+   "id": "nuevo",
+   "campo": "cita",
+   "accion": "create",
+   "valor": "C-1240"
+  },
+  {
+   "entidad": "facturas",
+   "id": "nuevo",
+   "campo": "valor",
+   "accion": "create",
+   "valor": 95000
+  }
+ ],
+ "lista_blanca": []
+}

@@ -1,0 +1,268 @@
+
+Traza e573f6cd0759
+Tarea e573f6cd0759
+Instrucción:
+ Corrige el teléfono de Marta Lucía Gil: es 3157778899.
+Estado:
+ terminada · 
+Duración:
+ 103.6 s ·
+Llamadas al modelo:
+ 11 · 
+Acciones:
+ 12
+Actualicé el teléfono de Marta Lucía Gil (P-0012) a 3157778899 y verifiqué que el cambio se guardó correctamente
+#1
+2.66 s
+inicio
+ (sin título)
+#2
+4.13 s
+modal
+ (sin título)
+#3
+4.13 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#4
+6.01 s
+modal
+ Clínica Los Cerezos
+#5
+6.01 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#6
+8.71 s
+interpretacion
+ editar
+{
+ "op": "editar",
+ "entidad": "clientes",
+ "objetivo": {
+  "nombre": "Marta Lucía Gil"
+ },
+ "cambios": {
+  "teléfono": "3157778899"
+ },
+ "filtros": {},
+ "pregunta": null,
+ "n_datos": 0,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#7
+12.67 s
+decision
+ navegar: Necesito acceder a la lista de pacientes para buscar a Marta Lucía Gil y editar su teléfono
+{
+ "accion": "navegar",
+ "ruta": [
+  "Pacientes",
+  "Lista de pacientes"
+ ],
+ "por_que": "Necesito acceder a la lista de pacientes para buscar a Marta Lucía Gil y editar su teléfono"
+}
+#8
+14.37 s
+menu
+ Clínic 1
+#9
+17.98 s
+pantalla
+ Pacientes A
+{
+ "oculto_ignorado": [
+  ">",
+  ">",
+  ">"
+ ]
+}
+#10
+17.98 s
+resultado
+ abrí 'Pacientes A'
+#11
+25.7 s
+decision
+ escribir: Filtro por el nombre completo de la paciente para localizarla
+{
+ "accion": "escribir",
+ "campo": "Nombre",
+ "texto": "Marta Lucía Gil",
+ "por_que": "Filtro por el nombre completo de la paciente para localizarla"
+}
+#12
+30.38 s
+pantalla
+ Pacientes A
+#13
+30.39 s
+resultado
+ escribí 'Marta Lucía Gil' en el campo 'Nombre' (en 49,130). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#14
+36.19 s
+decision
+ clic: Abro el registro de Marta Lucía Gil para editar su teléfono
+{
+ "accion": "clic",
+ "id": 125,
+ "texto": "P-0012",
+ "por_que": "Abro el registro de Marta Lucía Gil para editar su teléfono"
+}
+#15
+38.22 s
+pantalla
+ Código: P-0012
+#16
+38.23 s
+resultado
+ clic en 'P-0012' -> pantalla 'Código: P-0012'
+#17
+44.9 s
+decision
+ escribir: Corrijo el teléfono de Marta Lucía Gil al valor solicitado 3157778899
+{
+ "accion": "escribir",
+ "campo": "Teléfono *",
+ "texto": "3157778899",
+ "por_que": "Corrijo el teléfono de Marta Lucía Gil al valor solicitado 3157778899"
+}
+#18
+47.73 s
+pantalla
+ Código: P-0012
+#19
+47.73 s
+resultado
+ escribí '3157778899' en el campo 'Teléfono *' (en 52,318). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#20
+54.16 s
+decision
+ clic: Guardo el cambio de teléfono pulsando Aplicar
+{
+ "accion": "clic",
+ "id": 56,
+ "texto": "Aplicar",
+ "por_que": "Guardo el cambio de teléfono pulsando Aplicar"
+}
+#21
+56.3 s
+pantalla
+ Paciente P-0012
+{
+ "oculto_ignorado": [
+  "|",
+  "--",
+  "|",
+  "|",
+  "|",
+  "|"
+ ]
+}
+#22
+56.3 s
+resultado
+ clic en 'Aplicar' -> pantalla 'Paciente P-0012'
+#23
+61.19 s
+decision
+ clic: Confirmo el cambio de teléfono en la ventana emergente para guardar la corrección
+{
+ "accion": "clic",
+ "id": 65,
+ "texto": "Confirmar",
+ "por_que": "Confirmo el cambio de teléfono en la ventana emergente para guardar la corrección"
+}
+#24
+63.43 s
+pantalla
+ Código: P-0012
+#25
+63.44 s
+resultado
+ clic en 'Confirmar' -> pantalla 'Código: P-0012'
+#26
+69.67 s
+decision
+ clic: Cierro el formulario para volver a la lista y reabrir el registro P-0012 para verificar que el teléfono 3157778899 quedó guardado
+{
+ "accion": "clic",
+ "id": 55,
+ "texto": "Cerrar",
+ "por_que": "Cierro el formulario para volver a la lista y reabrir el registro P-0012 para verificar que el teléfono 3157778899 quedó guardado"
+}
+#27
+73.41 s
+pantalla
+ Pacientes A
+{
+ "oculto_ignorado": [
+  ">",
+  ">",
+  ">"
+ ]
+}
+#28
+73.42 s
+resultado
+ clic en 'Cerrar' -> pantalla 'Pacientes A'
+#29
+80.18 s
+decision
+ clic: Reabro el registro de Marta Lucía Gil para verificar que el teléfono 3157778899 quedó guardado correctamente
+{
+ "accion": "clic",
+ "id": 128,
+ "texto": "P-0012",
+ "por_que": "Reabro el registro de Marta Lucía Gil para verificar que el teléfono 3157778899 quedó guardado correctamente"
+}
+#30
+82.25 s
+pantalla
+ Código: P-0012
+#31
+82.26 s
+resultado
+ clic en 'P-0012' -> pantalla 'Código: P-0012'
+#32
+89.93 s
+decision
+ clic: Cierro el formulario para volver a la lista y reabrir el registro para verificar que el teléfono se guardó correctamente
+{
+ "accion": "clic",
+ "id": 55,
+ "texto": "Cerrar",
+ "por_que": "Cierro el formulario para volver a la lista y reabrir el registro para verificar que el teléfono se guardó correctamente"
+}
+#33
+93.76 s
+pantalla
+ Pacientes A
+{
+ "oculto_ignorado": [
+  ">",
+  ">",
+  ">"
+ ]
+}
+#34
+93.77 s
+resultado
+ clic en 'Cerrar' -> pantalla 'Pacientes A'
+#35
+103.51 s
+decision
+ terminar: El teléfono 3157778899 ya está visible en la fila de Marta Lucía Gil en la tabla, confirmando que el cambio se guardó exitosamente
+{
+ "accion": "terminar",
+ "estado": "terminada",
+ "respuesta": null,
+ "hecho": "Actualicé el teléfono de Marta Lucía Gil (P-0012) a 3157778899 y verifiqué que el cambio se guardó correctamente",
+ "razon": null,
+ "reglas": [
+  "El teléfono actualizado se refleja inmediatamente en la tabla de pacientes después de aplicar y confirmar los cambios"
+ ],
+ "por_que": "El teléfono 3157778899 ya está visible en la fila de Marta Lucía Gil en la tabla, confirmando que el cambio se guardó exitosamente"
+}

@@ -1,0 +1,72 @@
+{
+ "id": "C10",
+ "nivel": "dificil",
+ "instruccion": "Natalia Rincón llamó: la cita de cardiología C-1305 del 21 de octubre se canceló por error. Reactívala. Si el sistema no deja reactivarla, créale una cita nueva igual (mismo médico, servicio, día, hora y consultorio, con cargo a su EPS y la autorización que le quedó libre) y déjala confirmada.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "paciente",
+   "accion": "create",
+   "valor": "P-0051"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "medico",
+   "accion": "create",
+   "valor": "Dr. Jorge Mejía Cano"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "servicio",
+   "accion": "create",
+   "valor": "Consulta cardiología"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "fecha",
+   "accion": "create",
+   "valor": "21/10/2026"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "hora",
+   "accion": "create",
+   "valor": "10:20"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "consultorio",
+   "accion": "create",
+   "valor": "205"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "pago",
+   "accion": "create",
+   "valor": "EPS"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "autorizacion",
+   "accion": "create",
+   "valor": "A-3008"
+  },
+  {
+   "entidad": "citas",
+   "id": "nuevo",
+   "campo": "estado",
+   "accion": "create",
+   "valor": "Confirmada"
+  }
+ ],
+ "lista_blanca": []
+}

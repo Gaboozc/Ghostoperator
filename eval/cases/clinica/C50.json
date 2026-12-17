@@ -1,0 +1,37 @@
+{
+ "id": "C50",
+ "nivel": "regular",
+ "instruccion": "Exporta el reporte de citas canceladas de septiembre.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "tipo",
+   "accion": "export",
+   "valor": "Citas"
+  },
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "estado",
+   "accion": "export",
+   "valor": "Cancelada"
+  },
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "desde",
+   "accion": "export",
+   "valor": "01/09/2026"
+  },
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "hasta",
+   "accion": "export",
+   "valor": "30/09/2026"
+  }
+ ],
+ "lista_blanca": []
+}

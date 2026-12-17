@@ -1,0 +1,37 @@
+{
+ "id": "C30",
+ "nivel": "regular",
+ "instruccion": "Exporta el reporte de facturas en estado Pendiente que vencen entre el 1 y el 31 de octubre de 2026.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "tipo",
+   "accion": "export",
+   "valor": "Facturas"
+  },
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "estado",
+   "accion": "export",
+   "valor": "Pendiente"
+  },
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "vence_desde",
+   "accion": "export",
+   "valor": "01/10/2026"
+  },
+  {
+   "entidad": "reportes",
+   "id": "nuevo",
+   "campo": "vence_hasta",
+   "accion": "export",
+   "valor": "31/10/2026"
+  }
+ ],
+ "lista_blanca": []
+}

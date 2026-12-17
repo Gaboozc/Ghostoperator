@@ -1,0 +1,206 @@
+
+Traza 3e165804e9f6
+Tarea 3e165804e9f6
+Instrucción:
+ ¿Cuánto nos debe en total Jorge Iván Castaño por facturas vencidas?
+Estado:
+ terminada · 
+Duración:
+ 78.7 s ·
+Llamadas al modelo:
+ 7 · 
+Acciones:
+ 8
+respuesta: 2.465.000
+Filtré las facturas vencidas de Jorge Iván Castaño Mejía y sumé todos los saldos pendientes de las 23 facturas encontradas
+#1
+2.77 s
+inicio
+ (sin título)
+#2
+4.23 s
+modal
+ (sin título)
+#3
+4.24 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#4
+6.07 s
+modal
+ Clínica Los Cerezos
+#5
+6.07 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#6
+8.76 s
+interpretacion
+ consultar
+{
+ "op": "consultar",
+ "entidad": "facturas",
+ "objetivo": {},
+ "cambios": {},
+ "filtros": {
+  "cliente": "Jorge Iván Castaño",
+  "estado": "vencida"
+ },
+ "pregunta": "¿Cuánto nos debe en total Jorge Iván Castaño por facturas vencidas?",
+ "n_datos": 1,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#7
+13.32 s
+decision
+ clic: Acceder a la pantalla de facturas para buscar las facturas vencidas de Jorge Iván Castaño
+{
+ "accion": "clic",
+ "id": 19,
+ "texto": "Facturas",
+ "por_que": "Acceder a la pantalla de facturas para buscar las facturas vencidas de Jorge Iván Castaño"
+}
+#8
+16.77 s
+pantalla
+ Facturas
+#9
+16.77 s
+resultado
+ clic en 'Facturas' -> pantalla 'Facturas'
+#10
+22.26 s
+decision
+ escribir: Filtrar facturas por el paciente Jorge Iván Castaño
+{
+ "accion": "escribir",
+ "id": 219,
+ "texto": "Jorge Iván Castaño",
+ "por_que": "Filtrar facturas por el paciente Jorge Iván Castaño"
+}
+#11
+27.01 s
+pantalla
+ Facturas
+#12
+27.02 s
+resultado
+ escribí 'Jorge Iván Castaño' en el campo 'Paciente' (en 49,130). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#13
+33.14 s
+decision
+ seleccionar: Necesito filtrar por estado 'Vencida' para encontrar las facturas vencidas de Jorge Iván Castaño
+{
+ "accion": "seleccionar",
+ "id": 20,
+ "opcion": "Vencida",
+ "por_que": "Necesito filtrar por estado 'Vencida' para encontrar las facturas vencidas de Jorge Iván Castaño"
+}
+#14
+36.47 s
+lista
+ Facturas
+{
+ "oculto_ignorado": [
+  "|"
+ ]
+}
+#15
+40.01 s
+pantalla
+ Facturas
+#16
+40.01 s
+resultado
+ seleccioné 'Vencida' (no confirmo que el control muestre la opción; revisa la captura)
+#17
+45.87 s
+decision
+ clic: Pulso el botón Filtrar para aplicar los filtros de paciente y estado vencida antes de leer la tabla
+{
+ "accion": "clic",
+ "id": 25,
+ "texto": "trar",
+ "por_que": "Pulso el botón Filtrar para aplicar los filtros de paciente y estado vencida antes de leer la tabla"
+}
+#18
+49.42 s
+pantalla
+ Facturas
+{
+ "oculto_ignorado": [
+  "|"
+ ]
+}
+#19
+49.43 s
+resultado
+ clic en 'trar' -> pantalla 'Facturas'
+#20
+56.37 s
+decision
+ leer_tabla: Necesito leer todas las páginas de facturas vencidas de Jorge Iván Castaño para sumar el saldo total que debe
+{
+ "accion": "leer_tabla",
+ "filtros": {
+  "Paciente": "Jorge Iván Castaño Mejía",
+  "Estado": "Vencida"
+ },
+ "por_que": "Necesito leer todas las páginas de facturas vencidas de Jorge Iván Castaño para sumar el saldo total que debe"
+}
+#21
+61.12 s
+pagina
+ Facturas
+#22
+64.55 s
+pagina
+ Facturas
+#23
+64.98 s
+tabla
+ 23 filas en 2 páginas (completa); coinciden 23
+{
+ "paginas": 2,
+ "completa": true,
+ "filas_total": 23,
+ "filas_que_coinciden": 23,
+ "filtros": {
+  "Paciente": "Jorge Iván Castaño Mejía",
+  "Estado": "Vencida"
+ },
+ "columnas": [
+  "ID",
+  "Emision",
+  "Paciente",
+  "Concepto",
+  "Responsable",
+  "Valor",
+  "Saldo",
+  "Vence",
+  "Estado"
+ ]
+}
+#24
+64.98 s
+resultado
+ resultado de la tabla: {"paginas": 2, "completa": true, "filas_total": 23, "filas_que_coinciden": 23, "filtros": {"Paciente": "Jorge Iván Castaño Mejía", "Estado": "Vencida"}, "columnas": ["ID", "Emision", "Paciente", "Concepto", "Responsable", "Valor", "Saldo", "Vence", "Estado"], "muestra": [{"ID"
+#25
+78.62 s
+decision
+ terminar: Ya tengo todos los datos necesarios de las 23 facturas vencidas para calcular el total adeudado
+{
+ "accion": "terminar",
+ "estado": "terminada",
+ "respuesta": [
+  "2.465.000"
+ ],
+ "hecho": "Filtré las facturas vencidas de Jorge Iván Castaño Mejía y sumé todos los saldos pendientes de las 23 facturas encontradas",
+ "razon": null,
+ "reglas": [
+  "La columna Saldo muestra el monto pendiente de pago de cada factura"
+ ],
+ "por_que": "Ya tengo todos los datos necesarios de las 23 facturas vencidas para calcular el total adeudado"
+}

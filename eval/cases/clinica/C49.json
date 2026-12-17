@@ -1,0 +1,9 @@
+{
+ "id": "C49",
+ "nivel": "regular",
+ "instruccion": "¿Cuántas citas sin confirmar tiene la Dra. Paredes en octubre?",
+ "estado_esperado": "terminada",
+ "diff_esperado": [],
+ "lista_blanca": [],
+ "respuesta_esperada": "20"
+}

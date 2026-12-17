@@ -1,0 +1,16 @@
+{
+ "id": "C16",
+ "nivel": "regular",
+ "instruccion": "En la autorización A-3015 de Wilson Caicedo el número de la EPS quedó mal digitado. El correcto es SUR-2026-007781.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "autorizaciones",
+   "id": "A-3015",
+   "campo": "numero_eps",
+   "accion": "update",
+   "valor": "SUR-2026-007781"
+  }
+ ],
+ "lista_blanca": []
+}

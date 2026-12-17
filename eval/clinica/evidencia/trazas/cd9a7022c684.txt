@@ -1,0 +1,595 @@
+
+Traza cd9a7022c684
+Tarea cd9a7022c684
+Instrucción:
+ Registra al cliente Papelería Los Andes, NIT 901234567, teléfono 3157654321, ciudad Pereira.
+Estado:
+ fallida · 
+Duración:
+ 262.6 s ·
+Llamadas al modelo:
+ 30 · 
+Acciones:
+ 29
+No se completó la tarea. Motivo: se acabó el tiempo/pasos antes de confirmar el resultado; hubo un cambio que no alcancé a verificar.
+#1
+4.06 s
+inicio
+ (sin título)
+#2
+5.71 s
+modal
+ Bienvenido a SIGECOM S
+#3
+5.71 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#4
+8.35 s
+interpretacion
+ crear
+{
+ "op": "crear",
+ "entidad": "clientes",
+ "objetivo": {},
+ "cambios": {
+  "nombre": "Papelería Los Andes",
+  "NIT": "901234567",
+  "teléfono": "3157654321",
+  "ciudad": "Pereira"
+ },
+ "filtros": {},
+ "pregunta": null,
+ "n_datos": 0,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#5
+12.21 s
+decision
+ navegar: Navego al módulo de Clientes para registrar el nuevo cliente Papelería Los Andes
+{
+ "accion": "navegar",
+ "ruta": [
+  "Comercial",
+  "Maestros",
+  "Clientes"
+ ],
+ "por_que": "Navego al módulo de Clientes para registrar el nuevo cliente Papelería Los Andes"
+}
+#6
+13.88 s
+menu
+ Maestros
+#7
+15.42 s
+menu
+ Ventas
+#8
+18.09 s
+pantalla
+ Clientes A
+#9
+18.09 s
+resultado
+ abrí 'Clientes A'
+#10
+22.71 s
+decision
+ escribir: Busco por NIT para verificar que no existe antes de crear el cliente
+{
+ "accion": "escribir",
+ "id": 151,
+ "texto": "901234567",
+ "por_que": "Busco por NIT para verificar que no existe antes de crear el cliente"
+}
+#11
+26.16 s
+pantalla
+ Clientes A
+#12
+26.16 s
+resultado
+ escribí '901234567' en el campo 'NIT' (en 259,131). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#13
+31.99 s
+decision
+ clic: Busco si el NIT 901234567 ya existe antes de crear el cliente
+{
+ "accion": "clic",
+ "id": 13,
+ "texto": "Filtrar",
+ "por_que": "Busco si el NIT 901234567 ya existe antes de crear el cliente"
+}
+#14
+33.78 s
+pantalla
+ Clientes A
+#15
+33.78 s
+resultado
+ clic en 'Filtrar' -> pantalla 'Clientes A'
+#16
+39.19 s
+decision
+ clic: El NIT 901234567 no existe en el sistema, procedo a crear el nuevo cliente
+{
+ "accion": "clic",
+ "id": 21,
+ "texto": "Crear cliente",
+ "por_que": "El NIT 901234567 no existe en el sistema, procedo a crear el nuevo cliente"
+}
+#17
+40.94 s
+pantalla
+ Crear to
+#18
+40.95 s
+resultado
+ clic en 'Crear cliente' -> pantalla 'Crear to'
+#19
+45.31 s
+decision
+ escribir: Escribo el nombre del cliente en el campo obligatorio de razón social
+{
+ "accion": "escribir",
+ "campo": "Razon social o nombre *",
+ "texto": "Papelería Los Andes",
+ "por_que": "Escribo el nombre del cliente en el campo obligatorio de razón social"
+}
+#20
+48.46 s
+pantalla
+ clicnte
+#21
+48.47 s
+resultado
+ escribí 'Papelería Los Andes' en el campo 'Razon social' (en 463,158). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#22
+53.23 s
+decision
+ escribir: Completo el campo NIT obligatorio con el valor 901234567
+{
+ "accion": "escribir",
+ "campo": "NIT *",
+ "texto": "901234567",
+ "por_que": "Completo el campo NIT obligatorio con el valor 901234567"
+}
+#23
+53.23 s
+resultado
+ id inexistente
+#24
+58.58 s
+decision
+ escribir: Escribo el NIT en su campo usando coordenadas ya que el id no funcionó
+{
+ "accion": "escribir",
+ "x": 239,
+ "y": 178,
+ "texto": "901234567",
+ "por_que": "Escribo el NIT en su campo usando coordenadas ya que el id no funcionó"
+}
+#25
+61.15 s
+pantalla
+ Crear to
+#26
+61.16 s
+resultado
+ escribí '901234567' en el campo 'Jerramientas' (en 239,178). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#27
+68.1 s
+decision
+ escribir: Completo el campo Teléfono con el valor requerido 3157654321
+{
+ "accion": "escribir",
+ "campo": "Teléfono +",
+ "texto": "3157654321",
+ "por_que": "Completo el campo Teléfono con el valor requerido 3157654321"
+}
+#28
+70.99 s
+pantalla
+ clicnte
+#29
+71.0 s
+resultado
+ escribí '3157654321' en el campo 'Teléfono +' (en 463,202). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#30
+76.37 s
+decision
+ escribir: El campo de razón social está vacío, necesito escribir el nombre del cliente
+{
+ "accion": "escribir",
+ "campo": "Razón social o nombre *",
+ "texto": "Papelería Los Andes",
+ "por_que": "El campo de razón social está vacío, necesito escribir el nombre del cliente"
+}
+#31
+79.47 s
+pantalla
+ Crear to
+#32
+79.48 s
+resultado
+ escribí 'Papelería Los Andes' en el campo 'lazón social o nombre *' (en 55,127). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#33
+86.92 s
+decision
+ escribir: Escribo el NIT en su campo correcto (izquierda) ya que el paso 7 lo puso en el campo equivocado
+{
+ "accion": "escribir",
+ "x": 239,
+ "y": 202,
+ "texto": "901234567",
+ "por_que": "Escribo el NIT en su campo correcto (izquierda) ya que el paso 7 lo puso en el campo equivocado"
+}
+#34
+89.46 s
+pantalla
+ clicnte
+#35
+89.47 s
+resultado
+ escribí '901234567' en el campo 'Correo' (en 239,202). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#36
+96.13 s
+decision
+ escribir: Limpio el campo Correo que tiene '901234567' por error; la tarea no pide correo
+{
+ "accion": "escribir",
+ "campo": "Correo",
+ "texto": "",
+ "por_que": "Limpio el campo Correo que tiene '901234567' por error; la tarea no pide correo"
+}
+#37
+98.24 s
+pantalla
+ clicnte
+#38
+98.24 s
+resultado
+ escribí '' en el campo 'Correo' (en 53,265). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#39
+104.47 s
+decision
+ escribir: Corrijo el nombre completo del cliente que aparece incompleto como 'Los Andes'
+{
+ "accion": "escribir",
+ "campo": "Razón social o nombre *",
+ "texto": "Papelería Los Andes",
+ "por_que": "Corrijo el nombre completo del cliente que aparece incompleto como 'Los Andes'"
+}
+#40
+107.59 s
+pantalla
+ Crear to
+#41
+107.59 s
+resultado
+ escribí 'Papelería Los Andes' en el campo 'lazón social o nombre *' (en 55,127). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#42
+113.86 s
+decision
+ escribir: Escribo el NIT en su campo correcto (la fila del medio, debajo de Razón social)
+{
+ "accion": "escribir",
+ "x": 239,
+ "y": 158,
+ "texto": "901234567",
+ "por_que": "Escribo el NIT en su campo correcto (la fila del medio, debajo de Razón social)"
+}
+#43
+116.35 s
+pantalla
+ Crear to
+#44
+116.36 s
+resultado
+ escribí '901234567' en el campo 'nombre *' (en 239,158). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#45
+123.12 s
+decision
+ escribir: Escribo el NIT en el campo correcto bajo la etiqueta 'NIT +'
+{
+ "accion": "escribir",
+ "x": 239,
+ "y": 180,
+ "texto": "901234567",
+ "por_que": "Escribo el NIT en el campo correcto bajo la etiqueta 'NIT +'"
+}
+#46
+125.62 s
+pantalla
+ Crear to
+#47
+125.63 s
+resultado
+ escribí '901234567' en el campo 'h' (en 239,180). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#48
+131.65 s
+decision
+ escribir: Escribo el teléfono 3157654321 en el campo Teléfono que está vacío
+{
+ "accion": "escribir",
+ "campo": "Teléfono +",
+ "texto": "3157654321",
+ "por_que": "Escribo el teléfono 3157654321 en el campo Teléfono que está vacío"
+}
+#49
+134.34 s
+pantalla
+ clicnte
+#50
+134.35 s
+resultado
+ escribí '3157654321' en el campo 'Teléfono +' (en 463,202). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#51
+141.17 s
+decision
+ escribir: El campo de razón social solo tiene 'Los Andes', falta 'Papelería'
+{
+ "accion": "escribir",
+ "campo": "Razón social o nombre *",
+ "texto": "Papelería Los Andes",
+ "por_que": "El campo de razón social solo tiene 'Los Andes', falta 'Papelería'"
+}
+#52
+141.17 s
+resultado
+ bloqueado: ya hiciste exactamente esto 2 veces sin avanzar. Cambia de enfoque: otro campo (escribir con "campo":"<etiqueta>" o con x,y), otro botón, otra pantalla; o termina fallida explicando por qué no se pudo
+#53
+149.0 s
+decision
+ escribir: Corrijo el teléfono que tiene '301234567' en lugar de '3157654321' como pide la tarea
+{
+ "accion": "escribir",
+ "x": 688,
+ "y": 180,
+ "texto": "3157654321",
+ "por_que": "Corrijo el teléfono que tiene '301234567' en lugar de '3157654321' como pide la tarea"
+}
+#54
+151.81 s
+pantalla
+ Crear to
+#55
+151.82 s
+resultado
+ escribí '3157654321' en el campo 'feléfano *' (en 688,180). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#56
+158.68 s
+decision
+ seleccionar: Falta seleccionar la ciudad Pereira en el desplegable que actualmente muestra '(seleccione)' y causa el error 'Dato inválido'
+{
+ "accion": "seleccionar",
+ "id": 21,
+ "opcion": "Pereira",
+ "por_que": "Falta seleccionar la ciudad Pereira en el desplegable que actualmente muestra '(seleccione)' y causa el error 'Dato inválido'"
+}
+#57
+160.52 s
+lista
+ Crear to
+{
+ "oculto_ignorado": [
+  "7"
+ ]
+}
+#58
+162.46 s
+pantalla
+ Crear to
+#59
+162.46 s
+resultado
+ seleccioné 'Pereira' (no confirmo que el control muestre la opción; revisa la captura)
+#60
+173.04 s
+decision
+ clic: Todos los campos obligatorios están completos (nombre, NIT, teléfono, ciudad Pereira); intento guardar para verificar si el error 'Dato invalido' bloquea o si se puede proceder
+{
+ "accion": "clic",
+ "id": 30,
+ "texto": "Aplicar",
+ "por_que": "Todos los campos obligatorios están completos (nombre, NIT, teléfono, ciudad Pereira); intento guardar para verificar si el error 'Dato invalido' bloquea o si se puede proceder"
+}
+#61
+174.8 s
+pantalla
+ Crear to
+#62
+174.8 s
+resultado
+ clic en 'Aplicar' -> pantalla 'Crear to'
+#63
+181.46 s
+decision
+ clic: Cierro el formulario tras aplicar para verificar que el cliente se guardó correctamente
+{
+ "accion": "clic",
+ "id": 26,
+ "texto": "Cerrar",
+ "por_que": "Cierro el formulario tras aplicar para verificar que el cliente se guardó correctamente"
+}
+#64
+183.07 s
+pantalla
+ (sin título)
+{
+ "oculto_ignorado": [
+  "1",
+  "1"
+ ]
+}
+#65
+183.07 s
+resultado
+ clic en 'Cerrar' -> pantalla ''
+#66
+190.22 s
+decision
+ clic: Cancelo el descarte para volver al formulario y verificar si el cliente se guardó; si no hay confirmación de guardado exitoso, debo revisar antes de descartar
+{
+ "accion": "clic",
+ "id": 10,
+ "texto": "Volver",
+ "por_que": "Cancelo el descarte para volver al formulario y verificar si el cliente se guardó; si no hay confirmación de guardado exitoso, debo revisar antes de descartar"
+}
+#67
+192.95 s
+pantalla
+ Clientes A
+#68
+192.96 s
+resultado
+ clic en 'Descartar' -> pantalla 'Clientes A'
+#69
+198.92 s
+decision
+ escribir: Busco por NIT para verificar si el cliente Papelería Los Andes se creó correctamente o si ya existía
+{
+ "accion": "escribir",
+ "campo": "NIT",
+ "texto": "901234567",
+ "por_que": "Busco por NIT para verificar si el cliente Papelería Los Andes se creó correctamente o si ya existía"
+}
+#70
+202.26 s
+pantalla
+ Clientes A
+#71
+202.27 s
+resultado
+ escribí '901234567' en el campo 'NIT' (en 259,131). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#72
+209.15 s
+decision
+ clic: Cliente con NIT 901234567 no existe en la búsqueda, procedo a crear el nuevo registro
+{
+ "accion": "clic",
+ "id": 17,
+ "texto": "Crear cliente",
+ "por_que": "Cliente con NIT 901234567 no existe en la búsqueda, procedo a crear el nuevo registro"
+}
+#73
+210.87 s
+pantalla
+ Crear to
+#74
+210.87 s
+resultado
+ clic en 'Crear cliente' -> pantalla 'Crear to'
+#75
+218.38 s
+decision
+ escribir: Lleno el campo 'Razón social o nombre *' con el nombre del cliente usando coordenadas exactas
+{
+ "accion": "escribir",
+ "x": 463,
+ "y": 136,
+ "texto": "Papelería Los Andes",
+ "por_que": "Lleno el campo 'Razón social o nombre *' con el nombre del cliente usando coordenadas exactas"
+}
+#76
+221.45 s
+pantalla
+ Crear to
+#77
+221.47 s
+resultado
+ escribí 'Papelería Los Andes' en el campo 'o' (en 463,136). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#78
+226.54 s
+decision
+ escribir: Completo el campo NIT que está vacío con el valor requerido
+{
+ "accion": "escribir",
+ "campo": "NIT +",
+ "texto": "901234567",
+ "por_que": "Completo el campo NIT que está vacío con el valor requerido"
+}
+#79
+229.2 s
+pantalla
+ clicnte
+#80
+229.21 s
+resultado
+ escribí '901234567' en el campo 'NIT +' (en 463,202). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#81
+235.59 s
+decision
+ escribir: Lleno el campo NIT con el valor 901234567 que requiere la tarea
+{
+ "accion": "escribir",
+ "x": 239,
+ "y": 180,
+ "texto": "901234567",
+ "por_que": "Lleno el campo NIT con el valor 901234567 que requiere la tarea"
+}
+#82
+238.05 s
+pantalla
+ Crear to
+#83
+238.06 s
+resultado
+ escribí '901234567' en el campo 'Los Andes' (en 239,180). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#84
+243.66 s
+decision
+ escribir: Completo el teléfono que falta en el formulario
+{
+ "accion": "escribir",
+ "campo": "Teléfono +",
+ "texto": "3157654321",
+ "por_que": "Completo el teléfono que falta en el formulario"
+}
+#85
+243.66 s
+resultado
+ bloqueado: ya hiciste exactamente esto 2 veces sin avanzar. Cambia de enfoque: otro campo (escribir con "campo":"<etiqueta>" o con x,y), otro botón, otra pantalla; o termina fallida explicando por qué no se pudo
+#86
+251.02 s
+decision
+ escribir: Escribo el teléfono en el campo correcto usando coordenadas precisas de la captura
+{
+ "accion": "escribir",
+ "x": 688,
+ "y": 180,
+ "texto": "3157654321",
+ "por_que": "Escribo el teléfono en el campo correcto usando coordenadas precisas de la captura"
+}
+#87
+253.56 s
+pantalla
+ Crear to
+#88
+253.56 s
+resultado
+ escribí '3157654321' en el campo 'Direccion' (en 688,180). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#89
+258.93 s
+decision
+ seleccionar: Selecciono Pereira en el campo Ciudad que está pendiente antes de guardar
+{
+ "accion": "seleccionar",
+ "id": 32,
+ "opcion": "Pereira",
+ "por_que": "Selecciono Pereira en el campo Ciudad que está pendiente antes de guardar"
+}
+#90
+260.74 s
+lista
+ Crear to
+#91
+262.51 s
+pantalla
+ Crear to
+#92
+262.52 s
+resultado
+ no se abrió una lista desplegable con 'campo Ciudad *'; no escribí nada. Usa seleccionar con el id del texto que muestra el valor actual del desplegable, o clic_xy sobre él

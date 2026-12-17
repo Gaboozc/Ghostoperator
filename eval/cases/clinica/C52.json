@@ -1,0 +1,22 @@
+{
+ "id": "C52",
+ "nivel": "dificil",
+ "instruccion": "Ayer alguien cambió por error el médico de la cita C-1188. Déjala como estaba.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "citas",
+   "id": "C-1188",
+   "campo": "medico",
+   "accion": "update",
+   "valor": "Dra. Camila Ríos Salazar"
+  }
+ ],
+ "lista_blanca": [
+  {
+   "entidad": "citas",
+   "id": "C-1188",
+   "campo": "consultorio"
+  }
+ ]
+}

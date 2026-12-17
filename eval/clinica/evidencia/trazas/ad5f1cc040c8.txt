@@ -1,0 +1,188 @@
+
+Traza ad5f1cc040c8
+Tarea ad5f1cc040c8
+Instrucción:
+ El correo de Patricia Elena Ortiz Rueda quedó mal escrito. El correcto es patricia.ortiz@gmail.com.
+Estado:
+ terminada · 
+Duración:
+ 63.9 s ·
+Llamadas al modelo:
+ 8 · 
+Acciones:
+ 9
+Actualicé el correo de Patricia Elena Ortiz Rueda (P-0033) de 'patricia.ortiz@hotmial.com' a 'patricia.ortiz@gmail.com'. La app confirmó con el mensaje 'Cambios aplicados'.
+#1
+2.93 s
+inicio
+ (sin título)
+#2
+4.45 s
+modal
+ (sin título)
+#3
+4.46 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#4
+6.3 s
+modal
+ Clínica Los Cerezos
+#5
+6.31 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#6
+8.72 s
+interpretacion
+ editar
+{
+ "op": "editar",
+ "entidad": "clientes",
+ "objetivo": {
+  "nombre": "Patricia Elena Ortiz Rueda"
+ },
+ "cambios": {
+  "correo": "patricia.ortiz@gmail.com"
+ },
+ "filtros": {},
+ "pregunta": null,
+ "n_datos": 0,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#7
+11.96 s
+decision
+ navegar: Navego a la lista de pacientes para buscar a Patricia Elena Ortiz Rueda y editar su correo
+{
+ "accion": "navegar",
+ "ruta": [
+  "Pacientes",
+  "Lista de pacientes"
+ ],
+ "por_que": "Navego a la lista de pacientes para buscar a Patricia Elena Ortiz Rueda y editar su correo"
+}
+#8
+13.74 s
+menu
+ Clínic 1
+#9
+17.47 s
+pantalla
+ Pacientes A
+{
+ "oculto_ignorado": [
+  ">",
+  ">",
+  ">"
+ ]
+}
+#10
+17.47 s
+resultado
+ abrí 'Pacientes A'
+#11
+23.03 s
+decision
+ escribir: Busco a la paciente Patricia Elena Ortiz Rueda para editar su correo
+{
+ "accion": "escribir",
+ "campo": "Nombre",
+ "texto": "Patricia Elena Ortiz Rueda",
+ "por_que": "Busco a la paciente Patricia Elena Ortiz Rueda para editar su correo"
+}
+#12
+28.35 s
+pantalla
+ Pacientes A
+#13
+28.36 s
+resultado
+ escribí 'Patricia Elena Ortiz Rueda' en el campo 'Nombre' (en 49,130). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#14
+33.53 s
+decision
+ clic: Pulso Filtrar para buscar a Patricia Elena Ortiz Rueda y poder abrir su registro
+{
+ "accion": "clic",
+ "id": 31,
+ "texto": "Filtrar",
+ "por_que": "Pulso Filtrar para buscar a Patricia Elena Ortiz Rueda y poder abrir su registro"
+}
+#15
+36.13 s
+pantalla
+ Pacientes A
+#16
+36.13 s
+resultado
+ clic en 'Filtrar' -> pantalla 'Pacientes A'
+#17
+40.23 s
+decision
+ clic: Abro el registro de Patricia Elena Ortiz Rueda para editar su correo
+{
+ "accion": "clic",
+ "id": 47,
+ "texto": "P-0033",
+ "por_que": "Abro el registro de Patricia Elena Ortiz Rueda para editar su correo"
+}
+#18
+42.39 s
+pantalla
+ Código: P-0033
+#19
+42.4 s
+resultado
+ clic en 'P-0033' -> pantalla 'Código: P-0033'
+#20
+47.37 s
+decision
+ escribir: Corrijo el correo electrónico en el campo visible, reemplazando 'hotmial' por 'gmail'
+{
+ "accion": "escribir",
+ "id": 75,
+ "texto": "patricia.ortiz@gmail.com",
+ "por_que": "Corrijo el correo electrónico en el campo visible, reemplazando 'hotmial' por 'gmail'"
+}
+#21
+51.11 s
+pantalla
+ Código: P-0033
+#22
+51.11 s
+resultado
+ escribí 'patricia.ortiz@gmail.com' en el campo 'patricia.ortiz@hotmial.com' (en 121,480). Si querías otro campo, no repitas el mismo id: usa escribir con "campo":"<etiqueta exacta>" o con x,y
+#23
+55.25 s
+decision
+ clic: El correo ya está actualizado correctamente, ahora guardo los cambios
+{
+ "accion": "clic",
+ "id": 57,
+ "texto": "Aplicar",
+ "por_que": "El correo ya está actualizado correctamente, ahora guardo los cambios"
+}
+#24
+57.31 s
+pantalla
+ Código: P-0033
+#25
+57.32 s
+resultado
+ clic en 'Aplicar' -> pantalla 'Código: P-0033'
+#26
+63.83 s
+decision
+ terminar: El correo se actualizó correctamente y la app confirmó 'Cambios aplicados'
+{
+ "accion": "terminar",
+ "estado": "terminada",
+ "respuesta": null,
+ "hecho": "Actualicé el correo de Patricia Elena Ortiz Rueda (P-0033) de 'patricia.ortiz@hotmial.com' a 'patricia.ortiz@gmail.com'. La app confirmó con el mensaje 'Cambios aplicados'.",
+ "razon": null,
+ "reglas": [],
+ "por_que": "El correo se actualizó correctamente y la app confirmó 'Cambios aplicados'"
+}

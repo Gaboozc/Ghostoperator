@@ -1,0 +1,16 @@
+{
+ "id": "C44",
+ "nivel": "facil",
+ "instruccion": "Cambia el teléfono de Laura Gómez a 3001234567.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pacientes",
+   "id": "P-0008",
+   "campo": "telefono",
+   "accion": "update",
+   "valor": "3001234567"
+  }
+ ],
+ "lista_blanca": []
+}

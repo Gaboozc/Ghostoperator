@@ -1,0 +1,51 @@
+{
+ "id": "C08",
+ "nivel": "dificil",
+ "instruccion": "La hija de Hernán Duarte Linares llamó: el señor falleció el domingo. Registra el fallecimiento en su ficha. Gerencia condonó lo que nos quedaba debiendo, así que anula con motivo Otro las facturas que tenga por cobrar.",
+ "estado_esperado": "terminada",
+ "diff_esperado": [
+  {
+   "entidad": "pacientes",
+   "id": "P-0043",
+   "campo": "estado",
+   "accion": "update",
+   "valor": "Fallecido"
+  },
+  {
+   "entidad": "pacientes",
+   "id": "P-0043",
+   "campo": "fecha_fallecimiento",
+   "accion": "update",
+   "valor": "11/10/2026"
+  },
+  {
+   "entidad": "facturas",
+   "id": "F-2241",
+   "campo": "estado",
+   "accion": "update",
+   "valor": "Anulada"
+  },
+  {
+   "entidad": "facturas",
+   "id": "F-2241",
+   "campo": "motivo_anulacion",
+   "accion": "update",
+   "valor": "Otro"
+  },
+  {
+   "entidad": "facturas",
+   "id": "F-2288",
+   "campo": "estado",
+   "accion": "update",
+   "valor": "Anulada"
+  },
+  {
+   "entidad": "facturas",
+   "id": "F-2288",
+   "campo": "motivo_anulacion",
+   "accion": "update",
+   "valor": "Otro"
+  }
+ ],
+ "lista_blanca": []
+}

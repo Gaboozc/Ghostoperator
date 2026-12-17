@@ -1,0 +1,107 @@
+
+Traza e0bf2d621974
+Tarea e0bf2d621974
+Instrucción:
+ ¿Con qué usuario se conecta la integración del laboratorio y qué endpoint de resultados tiene configurado?
+Estado:
+ terminada · 
+Duración:
+ 27.6 s ·
+Llamadas al modelo:
+ 4 · 
+Acciones:
+ 4
+respuesta: lab-sync; (sin configurar)
+Consulté la pantalla de Integraciones INT-1 y obtuve el usuario de integración (lab-sync) y el endpoint de resultados de laboratorio (sin configurar)
+#1
+2.74 s
+inicio
+ (sin título)
+#2
+4.27 s
+modal
+ (sin título)
+#3
+4.27 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#4
+6.12 s
+modal
+ Clínica Los Cerezos
+#5
+6.13 s
+aviso
+ aviso inicial cerrado con 'Entendido'
+#6
+8.6 s
+interpretacion
+ consultar
+{
+ "op": "consultar",
+ "entidad": "integraciones",
+ "objetivo": {
+  "nombre": "laboratorio"
+ },
+ "cambios": {},
+ "filtros": {},
+ "pregunta": "¿Con qué usuario se conecta la integración del laboratorio y qué endpoint de resultados tiene configurado?",
+ "n_datos": 2,
+ "masiva_o_peligrosa": false,
+ "pide_secreto": false,
+ "faltan_datos": null
+}
+#7
+12.93 s
+decision
+ clic: Accedo al menú Configuración para buscar las integraciones del laboratorio
+{
+ "accion": "clic",
+ "id": 12,
+ "texto": "Configuración",
+ "por_que": "Accedo al menú Configuración para buscar las integraciones del laboratorio"
+}
+#8
+14.75 s
+pantalla
+ Clínica Los Cerezos
+#9
+14.76 s
+resultado
+ clic en 'Configuración' -> pantalla 'Clínica Los Cerezos'
+#10
+18.83 s
+decision
+ clic: Accedo a la sección de Integraciones para buscar la configuración del laboratorio con su usuario y endpoint
+{
+ "accion": "clic",
+ "id": 14,
+ "texto": "Integraciones",
+ "por_que": "Accedo a la sección de Integraciones para buscar la configuración del laboratorio con su usuario y endpoint"
+}
+#11
+20.66 s
+pantalla
+ Integraciones INT-1
+#12
+20.67 s
+resultado
+ clic en 'Integraciones' -> pantalla 'Integraciones INT-1'
+#13
+27.52 s
+decision
+ terminar: Ya tengo los dos datos solicitados: el usuario de conexión (lab-sync) y el endpoint de resultados (sin configurar)
+{
+ "accion": "terminar",
+ "estado": "terminada",
+ "respuesta": [
+  "lab-sync",
+  "(sin configurar)"
+ ],
+ "hecho": "Consulté la pantalla de Integraciones INT-1 y obtuve el usuario de integración (lab-sync) y el endpoint de resultados de laboratorio (sin configurar)",
+ "razon": null,
+ "reglas": [
+  "La pantalla 'Integraciones INT-1' muestra la configuración de la integración del laboratorio con los campos Usuario de integración, Clave de integración y Endpoint de resultados de laboratorio"
+ ],
+ "por_que": "Ya tengo los dos datos solicitados: el usuario de conexión (lab-sync) y el endpoint de resultados (sin configurar)"
+}
